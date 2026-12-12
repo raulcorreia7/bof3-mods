@@ -1,5 +1,10 @@
 # Mod pack changelog
 
+## Store catalog · 2026-12-13
+
+- Published the official store catalog with download URLs, SHA-256 digests and byte counts for all
+  16 RC1 packs. The README documents custom store lists and how to opt out.
+
 ## 0.1.0-rc.1 · 2026-12-13
 
 - Six portable scripts can run together. Nightfall adds six vows, shrines, escalating challenges

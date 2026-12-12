@@ -1,0 +1,129 @@
+version = 1
+
+[[packs]]
+id = "30th-anniversary"
+name = "30th Anniversary"
+description = "Celebrate 30 years with gold on deep plum and a pixel crown."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-30th-anniversary.pk4"
+sha256 = "2739751ea477d5fe2fac22cf7c9e22fc5472f2ba9736568e10ed7a5c8f595064"
+bytes = 5784
+
+[[packs]]
+id = "auto-battle"
+name = "Auto Battle"
+description = "Start Auto in ordinary random battles. Hold Cancel during combat to resume manual control."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-auto-battle.pk4"
+sha256 = "2f2c78d475f8fdc7f1e9b3894d2033df64373d543d26a81b1f97344bfe5c50d5"
+bytes = 1848
+
+[[packs]]
+id = "bounty"
+name = "Bounty"
+description = "Double EXP and Zenny from victories, up to 1000 extra of each."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-bounty.pk4"
+sha256 = "698f935a1c60f496094eb6137b9159dce158d812cc0e704bdf49a53354c98224"
+bytes = 2277
+
+[[packs]]
+id = "christmas"
+name = "Christmas"
+description = "Dress the Enhanced overlay in evergreen, warm white and a pixel tree."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-christmas.pk4"
+sha256 = "b6d0de3086de157edddb8c4a2b5be06117b5c72ec42d83d6d7df006542831e70"
+bytes = 5779
+
+[[packs]]
+id = "ember-aurora"
+name = "Ember HD Aurora"
+description = "Highlight violet and gold with a palette glow mask, 4x rendering and 16:9 widescreen."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-ember-aurora.pk4"
+sha256 = "08821fded4923b484a3b62638cb4af21d04fa2c5894c1285362208d010f346d6"
+bytes = 6843
+
+[[packs]]
+id = "ember-comfort"
+name = "Ember HD Comfort"
+description = "Switch to the Comfort graphics profile. Disable to restore your previous look."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-ember-comfort.pk4"
+sha256 = "95fb844b8e258fc59644fc49ea3293660e87b626088d63b959bf170c21b532a1"
+bytes = 6824
+
+[[packs]]
+id = "ember-hd"
+name = "Ember HD Light"
+description = "Use Light graphics with 2x textures and sharp scaling. Disable to restore your previous look."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-ember-hd.pk4"
+sha256 = "381ef3c03ec0e5742fbac564fc57aa27374ba16e267e053ec9588545cd3c5f45"
+bytes = 9423
+
+[[packs]]
+id = "ember-prism"
+name = "Ember HD Prism"
+description = "Use contrast-adaptive sharpening, cool shadows and 4x rendering in 16:9."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-ember-prism.pk4"
+sha256 = "f9e4f7d7b3086b9f09ac78af7063e42c758884bb221968d058340e74ddf390e8"
+bytes = 6780
+
+[[packs]]
+id = "ember-sharp"
+name = "Ember HD"
+description = "Select the full HD profile with 4x rendering and selective glow."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-ember-sharp.pk4"
+sha256 = "64a1b19a0c5bce35c1d34f6b23dec72211a403a5527f4d8b12a570a477c62a43"
+bytes = 6777
+
+[[packs]]
+id = "lagoon"
+name = "Lagoon"
+description = "Switch to a cool teal interface with bright mint highlights. Replaces the active theme."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-lagoon.pk4"
+sha256 = "519972638e6e29cb7bf4568503276dec09eb1c2ecbb739425df88290284cb404"
+bytes = 5387
+
+[[packs]]
+id = "nightfall"
+name = "Nightfall"
+description = "Take seeded vows, hunt bounties and risk rewards throughout the story. Use separate saves."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-nightfall.pk4"
+sha256 = "df3c83f95b619f2f1bd8eee458a124e61949d1f8ccae824655de6aeff3e013bc"
+bytes = 32179
+
+[[packs]]
+id = "orchid"
+name = "Orchid"
+description = "Switch to a dark violet interface with pink highlights. Replaces the active theme."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-orchid.pk4"
+sha256 = "d2310204c6f99c614418fa345d0d9f2c49e9afa2ab41ad1c1d1e4c47a79a6288"
+bytes = 5382
+
+[[packs]]
+id = "second-wind"
+name = "Second Wind"
+description = "Restore party HP and AP after each victory."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-second-wind.pk4"
+sha256 = "debf303af5e7ced7124ada99a227320120b1c98d679e2ba52fbb77d7cc92f0ef"
+bytes = 1890
+
+[[packs]]
+id = "solstice"
+name = "Solstice"
+description = "Switch to warm amber accents and deep shadows. Replaces the active theme."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-solstice.pk4"
+sha256 = "31e8a7f87ea31ad4c1f8f526af7ec52fd222a1d2d43d13d665ce2461fa2b4fd4"
+bytes = 5377
+
+[[packs]]
+id = "teepo"
+name = "Teepo Scout"
+description = "Show field tips and post-battle advice. Party members and rewards stay the same."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-teepo.pk4"
+sha256 = "ee30f3c30749a2d0eb5b05be474f2e7ac39f31799f0e00c4f594d6caab0154f6"
+bytes = 7535
+
+[[packs]]
+id = "wildcard"
+name = "Wildcard"
+description = "Roll for a reward or setback based on turns, injuries and your route seed."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-wildcard.pk4"
+sha256 = "a623245926d9364b4a99c68a6de8203263999d90b71a28c15b900022aeda5546"
+bytes = 4359

@@ -4,8 +4,31 @@ Use the [Enhanced desktop release](https://github.com/raulcorreia7/bof3-download
 and your own US game disc. Download trusted PK4s from the
 [separate mod releases](https://github.com/raulcorreia7/bof3-mods/releases).
 Copy them into the `mods` folder beside the executable and open **Game → Mods**.
+On desktop builds with **Game → Mod Store**, browse the official catalog in the game.
 New packs start disabled. Choose one display profile, one theme and any combination of scripts.
 Changing a pack's payload requires enabling it again.
+
+## Configure stores
+
+Enhanced uses the [official catalog](catalog.toml) by default. To choose stores, create
+`mod-stores.toml` beside your v1 settings file, normally `bof3.toml`. This file replaces the
+built-in list. Add up to four `[[stores]]` entries with a display `name` and an HTTPS catalog
+`url`. If multiple stores list the same pack ID, the first store's entry wins.
+
+```toml
+version = 1
+
+[[stores]]
+name = "Official BOF3 mods"
+url = "https://raw.githubusercontent.com/raulcorreia7/bof3-mods/main/catalog.toml"
+```
+
+To opt out of all stores, use this configuration instead.
+
+```toml
+version = 1
+stores = []
+```
 
 ## Choose a pack
 
@@ -43,4 +66,5 @@ and enemies. The HD profiles process your disc artwork at runtime.
 
 ## Files
 
-Download individual PK4s under Releases. Each contains its own guide and script or profile. Keep the archives intact when installing. The source archives on this page contain documentation.
+Download individual PK4s under Releases. Each contains its own guide and script or profile.
+Keep the archives intact when installing. The store catalog and documentation are available in this repository.
