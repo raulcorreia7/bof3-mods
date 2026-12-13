@@ -2,9 +2,10 @@
 
 ## 0.1.0-rc.2 · 2026-12-13
 
-- Eighteen separate PK4s for Enhanced desktop, with per-pack installation and usage guides.
-- Two data-only language packs provide English reference text and European Portuguese for 305 overlay keys, including submenu labels and footer controls. Original game dialogue remains unchanged.
-- All six runtime scripts pass strict Luau analysis against the read-only v1 event context. Re-enable Teepo Scout after updating its script annotations.
+- The 31 archives include 18 optional packs and 13 menu languages. Enhanced RC2 already includes the language set. Choose **Game → Language** to switch offline.
+- Each language covers 337 keys. Japanese, Korean, Simplified and Traditional Chinese, Russian and Polish include additional glyphs and font licenses. Dialogue still comes from the original disc.
+- Field Triage restores HP and AP after hard battles. Shared Training offsets part of the EXP split using the surviving party count. Both work alongside other scripts within the game's reward limits.
+- All eight runtime scripts pass strict Luau analysis. Re-enable Teepo Scout after updating its annotations.
 - Christmas and anniversary emblems now live separately from generator code. Existing palettes and artwork are preserved.
 - Use Enhanced desktop RC2 for language selection and the in-game store. Older installations can still use compatible packs manually.
 

@@ -7,6 +7,9 @@ You need Enhanced and your own US game disc. Classic skips these packs.
 
 ## Players
 
+**Looking for a language?** Open **Game → Language**. Enhanced RC2 already includes the full set.
+The language files here are standalone copies for translators and manual installation.
+
 1. **Browse** in Enhanced desktop RC2 under **Game → Mod Store → Refresh Catalog**. The store connects only on request.
 2. **Install** a pack after checking its source and description. Enhanced verifies its size, SHA-256 digest and pack identity. It leaves the pack disabled.
 3. **Enable** the pack in **Game → Mods**. Combine any scripts with one profile, one theme and one language. Toggling a script off stops future callbacks. Rewards already saved remain in the game.
@@ -23,7 +26,7 @@ Keep your memory cards, manual saves and their `.mods` files together when backi
 
 | Pack | What changes |
 | --- | --- |
-| **Overlay languages** | English reference and European Portuguese cover 305 overlay keys. The original game dialogue stays unchanged. |
+| **Overlay languages** | Thirteen catalogs cover 337 keys each. Select them offline in Enhanced RC2. The original game dialogue stays unchanged. |
 | **Ember HD** | Choose Light, HD, Comfort, Aurora or Prism. Aurora adds a violet and gold glow mask. |
 | **Overlay themes** | Lagoon, Solstice, Orchid, Christmas and 30th Anniversary each replace the previous theme. |
 | **Nightfall** | Take on seeded challenges, vows, shrines and risk-reward events across your existing playthrough. |
@@ -31,6 +34,8 @@ Keep your memory cards, manual saves and their `.mods` files together when backi
 | **Auto Battle** | Start Auto for eligible random encounters. Manual input takes priority. |
 | **Second Wind** | Recover party HP and AP following a victory. |
 | **Bounty** | Double eligible EXP and Zenny within the game's adjustment limits. |
+| **Field Triage** | Restore party HP and AP after a casualty or a drawn-out fight with heavy damage. |
+| **Shared Training** | Earn back part of the EXP split between surviving party members. |
 | **Wildcard** | Roll a seeded prize or penalty after each fight. |
 
 ## Try a single run on Linux
