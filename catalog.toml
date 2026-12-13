@@ -4,126 +4,246 @@ version = 1
 id = "30th-anniversary"
 name = "30th Anniversary"
 description = "Celebrate 30 years with gold on deep plum and a pixel crown."
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-30th-anniversary.pk4"
-sha256 = "2739751ea477d5fe2fac22cf7c9e22fc5472f2ba9736568e10ed7a5c8f595064"
-bytes = 5784
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-30th-anniversary.pk4"
+sha256 = "3de0ffc35a472d286ffef0a7d5aba147e9046d3514f043f3634c08043350aefb"
+bytes = 5166
 
 [[packs]]
 id = "auto-battle"
 name = "Auto Battle"
 description = "Start Auto in ordinary random battles. Hold Cancel during combat to resume manual control."
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-auto-battle.pk4"
-sha256 = "2f2c78d475f8fdc7f1e9b3894d2033df64373d543d26a81b1f97344bfe5c50d5"
-bytes = 1848
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-auto-battle.pk4"
+sha256 = "85e3a5fec838f626375de20b54f6743cb33cb30f1ed6c48dfa66cb3186cbae0d"
+bytes = 1794
 
 [[packs]]
 id = "bounty"
 name = "Bounty"
 description = "Double EXP and Zenny from victories, up to 1000 extra of each."
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-bounty.pk4"
-sha256 = "698f935a1c60f496094eb6137b9159dce158d812cc0e704bdf49a53354c98224"
-bytes = 2277
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-bounty.pk4"
+sha256 = "98c41c858db53b05ccf0e4330b1b5a1d3b26fb95cd9097ada0acc78e8eea1983"
+bytes = 2361
 
 [[packs]]
 id = "christmas"
 name = "Christmas"
 description = "Dress the Enhanced overlay in evergreen, warm white and a pixel tree."
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-christmas.pk4"
-sha256 = "b6d0de3086de157edddb8c4a2b5be06117b5c72ec42d83d6d7df006542831e70"
-bytes = 5779
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-christmas.pk4"
+sha256 = "6b2c3fbddcfc439a48d7825499ca31482749f5730e1756271f16dfb739c94e70"
+bytes = 5161
 
 [[packs]]
 id = "ember-aurora"
 name = "Ember HD Aurora"
 description = "Highlight violet and gold with a palette glow mask, 4x rendering and 16:9 widescreen."
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-ember-aurora.pk4"
-sha256 = "08821fded4923b484a3b62638cb4af21d04fa2c5894c1285362208d010f346d6"
-bytes = 6843
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-ember-aurora.pk4"
+sha256 = "2d4289514e6257b1c9d17e5caf7c08daf2043cce4d7df96561f6d94bf97ec544"
+bytes = 5762
 
 [[packs]]
 id = "ember-comfort"
 name = "Ember HD Comfort"
 description = "Switch to the Comfort graphics profile. Disable to restore your previous look."
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-ember-comfort.pk4"
-sha256 = "95fb844b8e258fc59644fc49ea3293660e87b626088d63b959bf170c21b532a1"
-bytes = 6824
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-ember-comfort.pk4"
+sha256 = "3b2c645a3e6eee2538e0279eb85fb495bbbda65da9f809691da7fa3ce06429f0"
+bytes = 5743
 
 [[packs]]
 id = "ember-hd"
 name = "Ember HD Light"
 description = "Use Light graphics with 2x textures and sharp scaling. Disable to restore your previous look."
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-ember-hd.pk4"
-sha256 = "381ef3c03ec0e5742fbac564fc57aa27374ba16e267e053ec9588545cd3c5f45"
-bytes = 9423
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-ember-hd.pk4"
+sha256 = "312e0f6f1d5a9763f64722fa07357c0bdfecf93ed02833151191ed4f57c87d83"
+bytes = 8342
 
 [[packs]]
 id = "ember-prism"
 name = "Ember HD Prism"
 description = "Use contrast-adaptive sharpening, cool shadows and 4x rendering in 16:9."
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-ember-prism.pk4"
-sha256 = "f9e4f7d7b3086b9f09ac78af7063e42c758884bb221968d058340e74ddf390e8"
-bytes = 6780
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-ember-prism.pk4"
+sha256 = "94e9e6f63776b17882e40189f56eb7b4111a0ffb55677aeb51a2fb4c7cefc171"
+bytes = 5699
 
 [[packs]]
 id = "ember-sharp"
 name = "Ember HD"
 description = "Select the full HD profile with 4x rendering and selective glow."
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-ember-sharp.pk4"
-sha256 = "64a1b19a0c5bce35c1d34f6b23dec72211a403a5527f4d8b12a570a477c62a43"
-bytes = 6777
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-ember-sharp.pk4"
+sha256 = "3b7be6b8117b52834bb8c0c22b071913140b5639d5eaf014ff45846ef0a57f66"
+bytes = 5696
+
+[[packs]]
+id = "field-triage"
+name = "Field Triage"
+description = "Recover party HP and AP after a fallen ally or a long fight with widespread injuries."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-field-triage.pk4"
+sha256 = "4aa89f0f4a775210dca6cf0d76d425ef008a7f7cc5c2dd45bf46f52bf86d856d"
+bytes = 2584
 
 [[packs]]
 id = "lagoon"
 name = "Lagoon"
 description = "Switch to a cool teal interface with bright mint highlights. Replaces the active theme."
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-lagoon.pk4"
-sha256 = "519972638e6e29cb7bf4568503276dec09eb1c2ecbb739425df88290284cb404"
-bytes = 5387
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-lagoon.pk4"
+sha256 = "8f3ea19daa367f8f5bbce3e626d7ea6da7e86cc13fbbccf01b530f542c0bbb1d"
+bytes = 4769
+
+[[packs]]
+id = "locale-de-de"
+name = "Deutsch (Deutschland)"
+description = "Deutsche Menüs, Einstellungen und Suche für Enhanced mit Schnellzugriff auf dem Titelbildschirm."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-locale-de-de.pk4"
+sha256 = "363370f40a015a99982ef6f4b83b090c4bd01c9b18698eb79c9a2162ad0a92b3"
+bytes = 23120
+
+[[packs]]
+id = "locale-en"
+name = "English Reference"
+description = "Use the English reference for supported Enhanced settings, search and title text."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-locale-en.pk4"
+sha256 = "5a2316e9bf08a4738602786c5973b346fc17ac10e433916bce3c53e5b62433b4"
+bytes = 21811
+
+[[packs]]
+id = "locale-es-es"
+name = "Español (España)"
+description = "Menús, ajustes, búsqueda y acceso desde la pantalla de título de Enhanced en español de España."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-locale-es-es.pk4"
+sha256 = "b282c86fef65eb329e2f34b7e74dc56b20857be0ba0de017d81892f2b4a0cc04"
+bytes = 24095
+
+[[packs]]
+id = "locale-fr-fr"
+name = "Français (France)"
+description = "Menus, paramètres, recherche et raccourci de l’écran titre d’Enhanced en français de France."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-locale-fr-fr.pk4"
+sha256 = "6fe2ed27226b9e556be1698f0adceda25b2ea7bdadedceb3c373053edd6e96d8"
+bytes = 23752
+
+[[packs]]
+id = "locale-it-it"
+name = "Italiano (Italia)"
+description = "Menu, impostazioni, ricerca e scorciatoia dalla schermata del titolo di Enhanced in italiano."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-locale-it-it.pk4"
+sha256 = "a23b7118bf1d5f79f4d007849b0703ff106e19d225dd5ad6a7681f3672673ad8"
+bytes = 23868
+
+[[packs]]
+id = "locale-ja-jp"
+name = "Nihongo (Japan)"
+description = "Enhanced menus, settings, search and title shortcut in Japanese."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-locale-ja-jp.pk4"
+sha256 = "f780f9e07a3fd4f0b4932f95c9f590ab9213d52b128a319f2c2cb9f759d6c209"
+bytes = 58267
+
+[[packs]]
+id = "locale-ko-kr"
+name = "Hangugeo (South Korea)"
+description = "Enhanced menus, settings, search and title shortcut in Korean for South Korea."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-locale-ko-kr.pk4"
+sha256 = "363c55df0c619b6b4b489340cbc38897bf71203dc08cb2a4a386886c1732f4a9"
+bytes = 54136
+
+[[packs]]
+id = "locale-pl-pl"
+name = "Polski (Polska)"
+description = "Menu, ustawienia, wyszukiwanie i skrót na ekranie tytułowym Enhanced po polsku."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-locale-pl-pl.pk4"
+sha256 = "2c248e7e1090fdf24e3ab4940e76c4d11fdc3a42e43f42f23b6327543df576ac"
+bytes = 28442
+
+[[packs]]
+id = "locale-pt-br"
+name = "Português (Brasil)"
+description = "Menus, configurações, busca e atalho na tela de título do Enhanced em português do Brasil."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-locale-pt-br.pk4"
+sha256 = "664b86d55835834c8cc5f5dd5c7ffd182dbc33630042903fba25b58df267721c"
+bytes = 23879
+
+[[packs]]
+id = "locale-pt-pt"
+name = "Português (Portugal)"
+description = "Menus, definições, pesquisa e atalho no ecrã de título do Enhanced em português europeu."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-locale-pt-pt.pk4"
+sha256 = "c6dba39924433a70125c60dc5f8eb0c9a9712bcaf7d81fbb2147502c7be46d79"
+bytes = 24320
+
+[[packs]]
+id = "locale-ru-ru"
+name = "Russkiy (Russia)"
+description = "Enhanced menus, settings, search and title shortcut in Russian."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-locale-ru-ru.pk4"
+sha256 = "742911f9249c25234e03d8454204fdaf04275148a560286519eb4bc717bd42dc"
+bytes = 37274
+
+[[packs]]
+id = "locale-zh-cn"
+name = "Zhongwen (China, Simplified)"
+description = "Enhanced menus, settings, search and title shortcut in Simplified Chinese for China."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-locale-zh-cn.pk4"
+sha256 = "cfce1cb9df9250c425b71c7246941ba7ec3874eaf0f39681e876e82719ba7faa"
+bytes = 60989
+
+[[packs]]
+id = "locale-zh-tw"
+name = "Zhongwen (Taiwan, Traditional)"
+description = "Enhanced menus, settings, search and title shortcut in Traditional Chinese for Taiwan."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-locale-zh-tw.pk4"
+sha256 = "4eaf51a370ab027760db8742958fba83e2c0ce5024463d584fb443612e608ed0"
+bytes = 60160
 
 [[packs]]
 id = "nightfall"
 name = "Nightfall"
 description = "Take seeded vows, hunt bounties and risk rewards throughout the story. Use separate saves."
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-nightfall.pk4"
-sha256 = "df3c83f95b619f2f1bd8eee458a124e61949d1f8ccae824655de6aeff3e013bc"
-bytes = 32179
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-nightfall.pk4"
+sha256 = "4365ecf49435257ca4d2db6f2be095d8e4d7d1aa06216ea18c3eefcf3e4df87e"
+bytes = 27729
 
 [[packs]]
 id = "orchid"
 name = "Orchid"
 description = "Switch to a dark violet interface with pink highlights. Replaces the active theme."
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-orchid.pk4"
-sha256 = "d2310204c6f99c614418fa345d0d9f2c49e9afa2ab41ad1c1d1e4c47a79a6288"
-bytes = 5382
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-orchid.pk4"
+sha256 = "e2bde25d6f0175c7f204a2e96cb9406df1d421ee9481dd161e8cb15cf944618d"
+bytes = 4764
 
 [[packs]]
 id = "second-wind"
 name = "Second Wind"
 description = "Restore party HP and AP after each victory."
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-second-wind.pk4"
-sha256 = "debf303af5e7ced7124ada99a227320120b1c98d679e2ba52fbb77d7cc92f0ef"
-bytes = 1890
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-second-wind.pk4"
+sha256 = "d291291e4b9617147692b66510bcbb83e5c98189b6888cba5c30573a4d1c003a"
+bytes = 1922
+
+[[packs]]
+id = "shared-training"
+name = "Shared Training"
+description = "Earn extra EXP when two or more allies survive. Makes up part of the group EXP split."
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-shared-training.pk4"
+sha256 = "501b757db656e221339c12477c349299481e2157a7b39d033b7f9145887a6650"
+bytes = 3269
 
 [[packs]]
 id = "solstice"
 name = "Solstice"
 description = "Switch to warm amber accents and deep shadows. Replaces the active theme."
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-solstice.pk4"
-sha256 = "31e8a7f87ea31ad4c1f8f526af7ec52fd222a1d2d43d13d665ce2461fa2b4fd4"
-bytes = 5377
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-solstice.pk4"
+sha256 = "6974f1d573c045286ebfb8447dbd5df134e989f761db7f697fc21ef6b408f340"
+bytes = 4759
 
 [[packs]]
 id = "teepo"
 name = "Teepo Scout"
 description = "Show field tips and post-battle advice. Party members and rewards stay the same."
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-teepo.pk4"
-sha256 = "ee30f3c30749a2d0eb5b05be474f2e7ac39f31799f0e00c4f594d6caab0154f6"
-bytes = 7535
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-teepo.pk4"
+sha256 = "dda6e60b993611b33313e58288894adee9ce952ac5900cb7591229f38aadc825"
+bytes = 7071
 
 [[packs]]
 id = "wildcard"
 name = "Wildcard"
 description = "Roll for a reward or setback based on turns, injuries and your route seed."
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.1/bof3-wildcard.pk4"
-sha256 = "a623245926d9364b4a99c68a6de8203263999d90b71a28c15b900022aeda5546"
-bytes = 4359
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.1.0-rc.2/bof3-wildcard.pk4"
+sha256 = "5ef486e2ccea8d00355b40c443cb2f579eac06675ac88c0d9c409998f4138858"
+bytes = 4550
