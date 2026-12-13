@@ -1,5 +1,13 @@
 # Mod pack changelog
 
+## 0.1.0-rc.2 · 2026-12-13
+
+- Eighteen separate PK4s for Enhanced desktop, with per-pack installation and usage guides.
+- Two data-only language packs provide English reference text and European Portuguese for 305 overlay keys, including submenu labels and footer controls. Original game dialogue remains unchanged.
+- All six runtime scripts pass strict Luau analysis against the read-only v1 event context. Re-enable Teepo Scout after updating its script annotations.
+- Christmas and anniversary emblems now live separately from generator code. Existing palettes and artwork are preserved.
+- Use Enhanced desktop RC2 for language selection and the in-game store. Older installations can still use compatible packs manually.
+
 ## Store catalog · 2026-12-13
 
 - Published the official store catalog with download URLs, SHA-256 digests and byte counts for all
