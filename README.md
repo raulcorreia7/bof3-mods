@@ -12,6 +12,10 @@ Optional `.pk4` packs for *Breath of Fire III* Enhanced. Classic does not load m
 
 > **Languages**: Enhanced already bundles `languages/languages.pk4` (13 menu languages) out of the box — select your language in **Gameplay → Language**. The standalone `languages.pk4` in releases is provided for translators and manual updates.
 
+The optional `remaster.zip` contains `mods/remaster.pk4` plus the offline Remaster generator. Its
+`schema_version = 2` profiles require Enhanced 0.6.0 or newer. Extract the kit and follow its
+`README.md`.
+
 ## Updating or Removing a Pack
 
 1. Disable the pack in **Gameplay → Mods** and close Enhanced.
@@ -22,8 +26,14 @@ Optional `.pk4` packs for *Breath of Fire III* Enhanced. Classic does not load m
 
 | Pack | Type | Description |
 | --- | --- | --- |
+| `battle-chain.pk4` | Luau v1 script | Consecutive-win reward chain with pity ramps |
+| `elite-affixes.pk4` | Luau v1 script | Elite affixes on non-boss random encounters |
 | `field-triage.pk4` | Luau v1 script | Post-battle field recovery helper |
+| `haptic-feedback.pk4` | Luau v1 script | Controller rumble cues for gameplay and UI events |
+| `master-guard.pk4` | Luau v1 script | Master stat protection, faster lessons and Examine odds |
 | `second-wind.pk4` | Luau v1 script | Low-HP comeback recovery mechanic |
+| `seeded-remix.pk4` | Luau v1 script | Seeded omens, shop price swings and larger stacks |
 | `shared-training.pk4` | Luau v1 script | Bench party experience sharing |
+| `tactical-hard.pk4` | Luau v1 script | Tougher enemies and tactical victory loot |
 | `themes.pk4` | Overlay themes | Six UI palettes (Black Lantern, Lagoon, Solstice, Orchid, Christmas, 30th Anniversary) |
 | `languages.pk4` | Overlay languages | 13 menu language catalogs with regional font sheets |
