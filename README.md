@@ -37,3 +37,5 @@ The optional `remaster.zip` contains `mods/remaster.pk4` plus the offline Remast
 | `tactical-hard.pk4` | Luau v1 script | Tougher enemies and tactical victory loot |
 | `themes.pk4` | Overlay themes | Six UI palettes (Black Lantern, Lagoon, Solstice, Orchid, Christmas, 30th Anniversary) |
 | `languages.pk4` | Overlay languages | 13 menu language catalogs with regional font sheets |
+
+[Contributor workflow and engineering rules](CONTRIBUTING.md) · [Agent guide](AGENTS.md)
