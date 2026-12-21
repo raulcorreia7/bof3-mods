@@ -10,8 +10,7 @@ checkout as a workspace.
   counts must match the uploaded assets.
 - Mods target Enhanced, not Classic. Update pack sources in `bof3-modpacks`, test with the
   Enhanced runtime, then publish here with release notes from `CHANGELOG.md`.
-- Keep pack boundaries explicit and composable: one concern per pack, explicit manifests and
-  schemas, validation, and plain domain-facing names without unnecessary `Bof3`/`BOF3_` prefixes.
 - Retail game fixes belong in `bof3-decomp` `main` via pull request first, then sync through
   `bof3-decomp` `enhanced` into the ports.
+- Follow [CONTRIBUTING.md](CONTRIBUTING.md) for pack and engineering rules.
 - Never commit game data, retail assets, local paths, or generated build output.
