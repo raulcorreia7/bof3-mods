@@ -39,3 +39,7 @@ The optional `remaster.zip` contains `mods/remaster.pk4` plus the offline Remast
 | `languages.pk4` | Overlay languages | 13 menu language catalogs with regional font sheets |
 
 [Contributor workflow and engineering rules](CONTRIBUTING.md) · [Agent guide](AGENTS.md)
+
+## License
+
+The MIT + NO CLAUDE License (MITNC-1.0). See [LICENSE](LICENSE).
