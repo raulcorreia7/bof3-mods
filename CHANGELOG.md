@@ -1,46 +1,110 @@
-# Mod pack changelog
+# Changelog
 
-## 0.3.0 · 2026-12-20
+All notable changes to the public BOF3 mod pack releases are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/2.0.0/), and versions follow
+[Semantic Versioning](https://semver.org/spec/v2.0.0.html). This repository is the public release
+home for pack archives; the pack source and build tree live in `bof3-modpacks`.
+
+## [Unreleased]
+
+## [0.3.0] - 2026-12-20
+
+### Added
 
 - Added six script packs: Battle Chain, Elite Affixes, Haptic Feedback, Master Guard, Seeded Remix
   and Tactical Hard Mode. All nine script packs use strict named-type Luau and deflated archives.
 - Added the 4× texture pack builder (`texture_pack.py`) and canonical `schema_version = 2`
   Remaster profiles in `remaster.zip`.
+
+### Changed
+
 - Refreshed `catalog.toml` with download URLs, SHA-256 digests and byte counts for all 11 official
   packs.
 
-## 0.2.1 · 2026-12-15
+## [0.2.1] - 2026-12-15
+
+### Added
 
 - Shipped five validated packs: `field-triage.pk4`, `second-wind.pk4`, `shared-training.pk4`,
   `themes.pk4` and `languages.pk4`.
+
+### Removed
+
 - Removed the legacy `bounty`, `nightfall`, `teepo` and `wildcard` script packs.
 
-## 0.2.0 · 2026-12-15
+## [0.2.0] - 2026-12-15
 
-- Bundled the 13 language catalogs as `languages.pk4` and the six themes as `themes.pk4`.
+### Added
+
 - Added the Remaster kit and Mod API v1 ports of the gameplay scripts.
 
-## 0.1.0-rc.2 · 2026-12-13
+### Changed
 
-- The 31 archives include 18 optional packs and 13 menu languages. Enhanced RC2 already includes the language set. Choose **Game → Language** to switch offline.
-- Each language covers 337 keys. Japanese, Korean, Simplified and Traditional Chinese, Russian and Polish include additional glyphs and font licenses. Dialogue still comes from the original disc.
-- Field Triage restores HP and AP after hard battles. Shared Training offsets part of the EXP split using the surviving party count. Both work alongside other scripts within the game's reward limits.
-- All eight runtime scripts pass strict Luau analysis. Re-enable Teepo Scout after updating its annotations.
-- Christmas and anniversary emblems now live separately from generator code. Existing palettes and artwork are preserved.
-- Use Enhanced desktop RC2 for language selection and the in-game store. Older installations can still use compatible packs manually.
+- Bundled the 13 language catalogs as `languages.pk4` and the six themes as `themes.pk4`.
 
-## Store catalog · 2026-12-13
+## [0.1.1] - 2026-12-13
 
+### Changed
+
+- The 13 menu languages now ship as one `languages.pk4` bundle instead of 13 per-language packs.
+  Entry IDs stay `locale-*`, so saved choices are unchanged. The bundle is not a Mod Store pack.
+- The six overlay themes now ship as one `themes.pk4` bundle instead of six per-theme packs.
+  Entry IDs stay the former pack IDs, so saved theme choices are unchanged. The bundle is not a
+  Mod Store pack; Enhanced reads bundle entries in `mods/` next to the single packs.
+- Bounty pays more as the road goes on: the base bonus grows at battles 40 and 80, High-stakes
+  contracts upgrade more often, and their premium keeps doubling to rank six.
+- Shared Training now pays every survivor the full solo EXP share, silently.
+- All menu languages now cover the scaling, encounter, battle-chance, stat-scaling and
+  infinite-resource cheat settings, with regenerated bitmap fonts.
+
+### Removed
+
+- Removed Teepo Scout, Wildcard and Field Triage, the Ember Aurora and Ember Comfort profiles,
+  and Nightfall's legacy Expedition configurations. The catalog drops from 19 packs to 8.
+- Auto Battle no longer pays victory drills; it starts Auto battles and warns at low HP.
+
+## [0.1.0] - 2026-12-13
+
+### Added
+
+- The 32 archives include 19 optional packs and 13 menu languages. Enhanced 0.1.0 already includes
+  the language set. Choose **Game → Language** to switch offline.
+- Each language covers the full Enhanced settings catalog, synced with the current menu labels and
+  cheat settings. Japanese, Korean, Simplified and Traditional Chinese, Russian and Polish include
+  additional glyphs and font licenses. Dialogue still comes from the original disc.
+- All runtime scripts pass strict Luau analysis and reproducible pack builds.
+- Use Enhanced 0.1.0 for language selection and the in-game store. Older installations can still
+  use compatible packs manually.
+
+## [0.1.0-rc.2] - 2026-12-13
+
+### Added
+
+- The 31 archives include 18 optional packs and 13 menu languages. Enhanced RC2 already includes
+  the language set. Choose **Game → Language** to switch offline.
+- Each language covers 337 keys. Japanese, Korean, Simplified and Traditional Chinese, Russian and
+  Polish include additional glyphs and font licenses. Dialogue still comes from the original disc.
+- Field Triage restores HP and AP after hard battles. Shared Training offsets part of the EXP split
+  using the surviving party count. Both work alongside other scripts within the game's reward
+  limits.
+- All eight runtime scripts pass strict Luau analysis. Re-enable Teepo Scout after updating its
+  annotations.
+- Christmas and anniversary emblems now live separately from generator code. Existing palettes and
+  artwork are preserved.
 - Published the official store catalog with download URLs, SHA-256 digests and byte counts for all
   16 RC1 packs. The README documents custom store lists and how to opt out.
+- Use Enhanced desktop RC2 for language selection and the in-game store. Older installations can
+  still use compatible packs manually.
 
-## 0.1.0-rc.1 · 2026-12-13
+## [0.1.0-rc.1] - 2026-12-13
+
+### Added
 
 - Six portable scripts can run together. Nightfall adds six vows, shrines, escalating challenges
   and seeded events. Teepo Scout, Bounty, Wildcard, Auto Battle and Second Wind work independently.
-- Five selectable Ember profiles cover 2× and 4× rendering, selective glow, flash reduction
-  and contrast-adaptive sharpening. Profiles restore previous settings when disabled.
-- Five overlay themes include Christmas and 30th Anniversary with separate pixel textures
-  inside their own PK4 mounts.
+- Five selectable Ember profiles cover 2× and 4× rendering, selective glow, flash reduction and
+  contrast-adaptive sharpening. Profiles restore previous settings when disabled.
+- Five overlay themes include Christmas and 30th Anniversary with separate pixel textures inside
+  their own PK4 mounts.
 - Enhanced desktop RC1 supports live selection. Older direct plugin launches still work for
   compatible hooks. Use a separate save folder for a modded run.

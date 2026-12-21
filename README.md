@@ -6,7 +6,7 @@ Optional `.pk4` packs for *Breath of Fire III* Enhanced. Classic does not load m
 
 ## Installation
 
-1. Download the `.pk4` files you want from the [latest release](https://github.com/raulcorreia7/bof3-mods/releases/latest) and verify them against `SHA256SUMS`.
+1. Download the `.pk4` files you want from the [latest release](https://github.com/raulcorreia7/bof3-mods/releases/latest) and verify them against the release checksum manifest (`SHA256SUMS` through v0.3.0; future releases use `SHA256SUMS.txt`).
 2. Copy the `.pk4` files into the `mods/` folder beside `bof3-enhanced` (leave the `.pk4` archives intact — do not unzip them).
 3. Launch Enhanced, open **Gameplay → Mods**, and enable the packs you want.
 
