@@ -1,9 +1,9 @@
 # Changelog
 
-All notable changes to the public BOF3 mod pack releases are documented here. The format follows
-[Keep a Changelog](https://keepachangelog.com/en/2.0.0/), and versions follow
-[Semantic Versioning](https://semver.org/spec/v2.0.0.html). This repository is the public release
-home for pack archives; the pack source and build tree live in `bof3-modpacks`.
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
@@ -108,3 +108,12 @@ home for pack archives; the pack source and build tree live in `bof3-modpacks`.
   their own PK4 mounts.
 - Enhanced desktop RC1 supports live selection. Older direct plugin launches still work for
   compatible hooks. Use a separate save folder for a modded run.
+
+[unreleased]: https://github.com/raulcorreia7/bof3-mods/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/raulcorreia7/bof3-mods/compare/v0.2.1...v0.3.0
+[0.2.1]: https://github.com/raulcorreia7/bof3-mods/compare/v0.2.0...v0.2.1
+[0.2.0]: https://github.com/raulcorreia7/bof3-mods/compare/v0.1.1...v0.2.0
+[0.1.1]: https://github.com/raulcorreia7/bof3-mods/compare/v0.1.0...v0.1.1
+[0.1.0]: https://github.com/raulcorreia7/bof3-mods/compare/v0.1.0-rc.2...v0.1.0
+[0.1.0-rc.2]: https://github.com/raulcorreia7/bof3-mods/compare/v0.1.0-rc.1...v0.1.0-rc.2
+[0.1.0-rc.1]: https://github.com/raulcorreia7/bof3-mods/releases/tag/v0.1.0-rc.1

@@ -34,9 +34,10 @@ else
 	$(MDFORMAT) --wrap 100 $(MD_SOURCES)
 endif
 
-check: ## Run doctor and catalog validation (note: release-check runs strict kacl-cli verify).
+check: ## Run doctor, catalog validation, and changelog verification.
 	$(MAKE) doctor
 	$(MAKE) validate
+	$(MAKE) release-check
 
 ##@ Release
 changelog: ## Preview changelog entries from git history (optional SINCE=<ref>).
