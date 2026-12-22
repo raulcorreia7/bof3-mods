@@ -16,7 +16,8 @@ and build tooling live in `bof3-modpacks`.
   `catalog.toml` and release assets here with matching filenames, SHA-256 digests, and byte counts.
 - Retail game fixes belong in `bof3-decomp` `main` via pull request first, then sync through
   `bof3-decomp` `enhanced` into the ports.
-- Keep release notes in `CHANGELOG.md` and verify `SHA256SUMS` / `catalog.toml` against the
+- Keep release notes in `CHANGELOG.md`, run `make doctor` and `make check` (or
+  `python3 tools/doctor.py --validate`), and verify `SHA256SUMS` / `catalog.toml` against the
   uploaded assets before reporting done.
 
 ## Engineering rules
