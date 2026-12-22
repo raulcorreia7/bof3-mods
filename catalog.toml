@@ -8,9 +8,21 @@ description = "Build a 1.0x-1.5x battle win chain (resets on flee/defeat/rest) w
 version = "1.0.0"
 category = "gameplay"
 schema = 1
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.3.0/battle-chain.pk4"
-sha256 = "a1bb8f4782bfc9ca31d6cead8f49ea9a5ce34a953ab74a6c2828eabd0d850592"
-bytes = 1753
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/battle-chain.pk4"
+sha256 = "2723c0f81adc71764b14fdb8c41685221047402c964b878199da2e35dc72d4ad"
+bytes = 1785
+
+[[packs]]
+id = "brightmaps"
+name = "Brightmaps"
+description = "Declarative spectral brightmap rules and legacy-to-modern lighting mappings."
+version = "1.0.0"
+category = "brightmaps"
+schema = 1
+default_enabled = true
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/brightmaps.pk4"
+sha256 = "8e496acefc2d7cc8ac763957bbe5e5a7ed6ad320123572d578ba8dcbdc7f958d"
+bytes = 15816
 
 [[packs]]
 id = "elite-affixes"
@@ -19,9 +31,9 @@ description = "12% of non-boss random battles promote one foe into a readable 1-
 version = "1.0.0"
 category = "gameplay"
 schema = 1
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.3.0/elite-affixes.pk4"
-sha256 = "ef7a10918999400742e106681c1883f654eefe74b6cbb849a424f8be36d091c4"
-bytes = 2798
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/elite-affixes.pk4"
+sha256 = "4cbaa1f30888be71c48c5e4beafe94a2d917b667af8f70613d23b1d11e4ed7db"
+bytes = 2815
 
 [[packs]]
 id = "field-triage"
@@ -30,9 +42,9 @@ description = "Recover HP and AP after hard fights, or receive a healing item wh
 version = "1.0.0"
 category = "gameplay"
 schema = 1
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.3.0/field-triage.pk4"
-sha256 = "4bcd39b2c22b4de3140823ad8e824a8f1c304f2bfdcff209817673db2385872c"
-bytes = 1131
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/field-triage.pk4"
+sha256 = "c355ee0aa152db31ade0583cebfc7cf900eb76c0606cd83ac1d578800abc65f1"
+bytes = 1147
 
 [[packs]]
 id = "haptic-feedback"
@@ -41,9 +53,9 @@ description = "Distinct controller rumble cues for hits, crits, spells, dragon s
 version = "1.0.0"
 category = "feedback"
 schema = 1
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.3.0/haptic-feedback.pk4"
-sha256 = "4207a33a1a5c6b91bbe1e38d356486f8d73b261e7a766df96ceb888407c480c7"
-bytes = 2407
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/haptic-feedback.pk4"
+sha256 = "4c8ad29e4670e8472387e7b1182959942da11664663c232b2d63f3bacb687b97"
+bytes = 2459
 
 [[packs]]
 id = "languages"
@@ -52,9 +64,9 @@ description = "Menu languages: English, Portuguese, German, French, Italian, Spa
 version = "1.0.0"
 category = "language"
 schema = 1
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.3.0/languages.pk4"
-sha256 = "29695cd1a7d9fdd661400c7ecbac29c262c0470cdf1aa884d5189c3e1cef66d7"
-bytes = 160004
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/languages.pk4"
+sha256 = "d86629d2b9cb30998f6556409223b221d1ca97e8ff698d8c9d41826307533732"
+bytes = 160020
 
 [[packs]]
 id = "master-guard"
@@ -63,9 +75,20 @@ description = "Protect Master level-up stat gains, speed Master lessons, learn a
 version = "1.0.0"
 category = "gameplay"
 schema = 1
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.3.0/master-guard.pk4"
-sha256 = "4bec16b1ae139e6b3699d87b0233672e11e6a4f6e01805381bb1bb9d6555dc92"
-bytes = 1616
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/master-guard.pk4"
+sha256 = "3dc527c21efeedc9f841da72333ed8b505c2ae123a24f5423187b58390c417c7"
+bytes = 1631
+
+[[packs]]
+id = "modern-atmosphere"
+name = "Modern Atmosphere"
+description = "Data-driven lighting, weather, and particle presets for seven iconic areas."
+version = "1.0.0"
+category = "atmosphere"
+schema = 1
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/modern-atmosphere.pk4"
+sha256 = "77bf39abfbb2736eb88264ce78f2af65510b36bfabbfd7173e785e448182b95c"
+bytes = 4440
 
 [[packs]]
 id = "second-wind"
@@ -74,9 +97,9 @@ description = "Restore party HP and AP after victory, with a chance of a consuma
 version = "1.0.0"
 category = "gameplay"
 schema = 1
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.3.0/second-wind.pk4"
-sha256 = "c15f91077e1169d084d0b8fcdc282ffa0ccdfc94d4511e5cd85be4b1fb8d8b11"
-bytes = 1052
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/second-wind.pk4"
+sha256 = "c4e925e6effb7be7901d606ab8c508e3e66ec8104438cd054bdfc1fe22c404eb"
+bytes = 1070
 
 [[packs]]
 id = "seeded-remix"
@@ -85,9 +108,9 @@ description = "Seeded area omens, deterministic shop price swings, and expanded 
 version = "1.1.0"
 category = "gameplay"
 schema = 1
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.3.0/seeded-remix.pk4"
-sha256 = "b69e0582066289e9070f049736ed7bca2f895f8a8a708e83dc42c24ec5d5d6a3"
-bytes = 2641
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/seeded-remix.pk4"
+sha256 = "dea0754c202948652624e9c3add5b35f85c3eec0877e59f0ac5fc6689f1c02c9"
+bytes = 2790
 
 [[packs]]
 id = "shared-training"
@@ -96,9 +119,9 @@ description = "Give every surviving party member a solo winner's share of battle
 version = "1.0.0"
 category = "gameplay"
 schema = 1
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.3.0/shared-training.pk4"
-sha256 = "f8f85dade4849bc3f0596ff0b6db92c314cf58eb8d5c6a60594be3215708e9e2"
-bytes = 754
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/shared-training.pk4"
+sha256 = "4fdf0d1c5382583322fce0f03eaf2a9619ece500e4d1dfe7756f59e8976a14b1"
+bytes = 788
 
 [[packs]]
 id = "tactical-hard"
@@ -107,6 +130,18 @@ description = "Tougher foes, higher damage caps, sharper enemy strikes, stronger
 version = "1.0.0"
 category = "gameplay"
 schema = 1
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.3.0/tactical-hard.pk4"
-sha256 = "afce8e53275eded26649848fabc5cedace94005c3e809301d7a0c369e590653b"
-bytes = 2116
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/tactical-hard.pk4"
+sha256 = "b13cdea380b109aee9d3a0216630939d28efc9a2bc37b0064370affaa8eefdf6"
+bytes = 2129
+
+[[packs]]
+id = "widescreen-hud"
+name = "Widescreen UI & HUD"
+description = "Aspect-aware Hor+ HUD layouts, azure and gold 9-slice UI skins, and safe zones."
+version = "1.0.0"
+category = "ui"
+schema = 1
+default_enabled = true
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/widescreen-hud.pk4"
+sha256 = "34a61eb95e759421798d44e96c0267096075ed82ece2c96101de9cc24267d3d2"
+bytes = 6160
