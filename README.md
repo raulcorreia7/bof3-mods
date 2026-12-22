@@ -10,7 +10,7 @@ Optional `.pk4` packs for *Breath of Fire III* Enhanced. Classic does not load m
 2. Copy the `.pk4` files into the `mods/` folder beside `bof3-enhanced` (leave the `.pk4` archives intact; do not unzip them).
 3. Launch Enhanced, open **Gameplay → Mods**, and enable the packs you want.
 
-> **Languages**: Enhanced already bundles `languages/languages.pk4` (13 menu languages) out of the box. Select your language in **Gameplay → Language**. The standalone `languages.pk4` in releases is provided for translators and manual updates.
+> **Languages**: Official Enhanced desktop releases do not bundle `languages/languages.pk4`. To enable menu translations (13 menu languages), copy `languages.pk4` into `languages/` beside the Enhanced executable, restart, and select your language in **Gameplay → Language**. Menu languages are not selectable mods under **Gameplay → Mods**. The current catalogs cover the older 397-string menu catalog, so new 0.6 settings may fall back to English.
 
 The optional `remaster.zip` contains `mods/remaster.pk4` plus the offline Remaster generator.
 New packs use the unified base version `1` (`schema = 1` / `schema_version = 1`). Extract the kit and
