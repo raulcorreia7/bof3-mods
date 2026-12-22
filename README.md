@@ -41,7 +41,6 @@ follow its `README.md`.
 | `brightmaps.pk4`        | Data pack         | Spectral brightmap rules and lighting mappings (default enabled)          |
 | `elite-affixes.pk4`     | Luau v1 script    | Elite affixes on non-boss random encounters                               |
 | `field-triage.pk4`      | Luau v1 script    | Post-battle field recovery helper                                         |
-| `haptic-feedback.pk4`   | Luau v1 script    | Controller rumble cues for gameplay and UI events                         |
 | `master-guard.pk4`      | Luau v1 script    | Master stat protection, faster lessons and Examine odds                   |
 | `modern-atmosphere.pk4` | Data pack         | Data-driven lighting, weather and particle presets for seven iconic areas |
 | `second-wind.pk4`       | Luau v1 script    | Low-HP comeback recovery mechanic                                         |
@@ -51,8 +50,10 @@ follow its `README.md`.
 | `widescreen-hud.pk4`    | Data pack         | Aspect-aware Hor+ HUD layouts and 9-slice UI skins (default enabled)      |
 | `languages.pk4`         | Overlay languages | 13 menu language catalogs with regional font sheets                       |
 
-The legacy `themes.pk4` ("Overlay themes") bundle has been retired from `catalog.toml`. Custom user
-theme packs remain supported locally in Enhanced.
+The legacy `themes.pk4` ("Overlay themes") bundle and `haptic-feedback.pk4` ("Haptic Feedback",
+superseded by Enhanced's native multi-phase haptics engine, `schema = 1` TOML profiles, and
+`haptics.play` scripting API) have been retired from `catalog.toml`. Custom user theme packs remain
+supported locally in Enhanced.
 
 ## Optional 60fps opening movie pack
 

@@ -15,6 +15,7 @@ RELEASE_PREFIX = "https://github.com/raulcorreia7/bof3-mods/releases/download/"
 SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
 PLACEHOLDER_RE = re.compile(r"<[^>]+>")
 REQUIRED_FILES = ("catalog.toml", "README.md", "CHANGELOG.md", "LICENSE")
+RETIRED_PACK_IDS = frozenset({"themes", "haptic-feedback"})
 REQUIRED_PACK_KEYS = (
     "id",
     "name",
@@ -83,9 +84,9 @@ def validate_catalog(catalog_path: Path, readme_path: Path) -> list[str]:
         if not isinstance(pack_id, str) or not pack_id:
             errors.append(f"{label}: id must be a non-empty string")
             continue
-        if pack_id == "themes":
+        if pack_id in RETIRED_PACK_IDS:
             errors.append(
-                f"{label}: retired 'themes' bundle must not appear in catalog.toml"
+                f"{label}: retired '{pack_id}' pack must not appear in catalog.toml"
             )
         if pack_id in seen_ids:
             errors.append(f"{label}: duplicate pack id '{pack_id}'")
