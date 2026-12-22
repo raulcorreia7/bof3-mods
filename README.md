@@ -1,4 +1,4 @@
-# Breath of Fire III — Enhanced Mod Packs
+# Breath of Fire III Enhanced mod packs
 
 [**Download Packs**](https://github.com/raulcorreia7/bof3-mods/releases/latest) · [**Get Enhanced**](https://github.com/raulcorreia7/bof3-enhanced/releases/latest) · [Downloads Hub](https://github.com/raulcorreia7/bof3-downloads)
 
@@ -7,10 +7,10 @@ Optional `.pk4` packs for *Breath of Fire III* Enhanced. Classic does not load m
 ## Installation
 
 1. Download the `.pk4` files you want from the [latest release](https://github.com/raulcorreia7/bof3-mods/releases/latest) and verify them against the release checksum manifest (`SHA256SUMS` through v0.3.0; future releases use `SHA256SUMS.txt`).
-2. Copy the `.pk4` files into the `mods/` folder beside `bof3-enhanced` (leave the `.pk4` archives intact — do not unzip them).
+2. Copy the `.pk4` files into the `mods/` folder beside `bof3-enhanced` (leave the `.pk4` archives intact; do not unzip them).
 3. Launch Enhanced, open **Gameplay → Mods**, and enable the packs you want.
 
-> **Languages**: Enhanced already bundles `languages/languages.pk4` (13 menu languages) out of the box — select your language in **Gameplay → Language**. The standalone `languages.pk4` in releases is provided for translators and manual updates.
+> **Languages**: Enhanced already bundles `languages/languages.pk4` (13 menu languages) out of the box. Select your language in **Gameplay → Language**. The standalone `languages.pk4` in releases is provided for translators and manual updates.
 
 The optional `remaster.zip` contains `mods/remaster.pk4` plus the offline Remaster generator.
 New packs use the unified base version `1` (`schema = 1` / `schema_version = 1`). Extract the kit and
