@@ -6,10 +6,10 @@ checkout as a workspace.
 
 ## Rules
 
-- Keep published pack filenames and versions stable; catalog URLs, SHA-256 digests, and byte
-  counts must match the uploaded assets.
-- Mods target Enhanced, not Classic. Update pack sources in `bof3-modpacks`, test with the
-  Enhanced runtime, then publish here with release notes from `CHANGELOG.md`.
+- Keep published pack filenames and versions stable; catalog URLs, SHA-256 digests, and byte counts
+  must match the uploaded assets.
+- Mods target Enhanced, not Classic. Update pack sources in `bof3-modpacks`, test with the Enhanced
+  runtime, then publish here with release notes from `CHANGELOG.md`.
 - Retail game fixes belong in `bof3-decomp` `main` via pull request first, then sync through
   `bof3-decomp` `enhanced` into the ports.
 - Follow [CONTRIBUTING.md](CONTRIBUTING.md) for pack and engineering rules; run `make doctor` and
@@ -23,9 +23,9 @@ checkout as a workspace.
   `version`, `category`, `schema = 1`, HTTPS release `url`, lowercase 64-hex `sha256`, and `bytes`.
 - **Retired bundle:** `themes` (`themes.pk4`) is removed from `catalog.toml`; custom user theme
   packs remain supported locally by Enhanced.
-- **Optional 60fps opening movie packs:** Never commit video binaries or placeholder URLs into
-  live `[[packs]]`. Use `opening_pack.py` from `bof3-modpacks` to compute the SHA-256 and emit
-  the `category = "movie"`, `restart_required = true` entry (256 MiB limit).
+- **Optional 60fps opening movie packs:** Never commit video binaries or placeholder URLs into live
+  `[[packs]]`. Use `opening_pack.py` from `bof3-modpacks` to compute the SHA-256 and emit the
+  `category = "movie"`, `restart_required = true` entry (256 MiB limit).
 - **Public cross-project links:** Pack sources live in
   [bof3-modpacks](https://github.com/raulcorreia7/bof3-modpacks), the runtime loader lives in
   [bof3-enhanced](https://github.com/raulcorreia7/bof3-enhanced), and retail fixes go through

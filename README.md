@@ -1,41 +1,52 @@
 # Breath of Fire III Enhanced mod packs
 
-[**Download Packs**](https://github.com/raulcorreia7/bof3-mods/releases/latest) · [**Get Enhanced**](https://github.com/raulcorreia7/bof3-enhanced/releases/latest) · [Downloads Hub](https://github.com/raulcorreia7/bof3-downloads)
+[**Download Packs**](https://github.com/raulcorreia7/bof3-mods/releases/latest) ·
+[**Get Enhanced**](https://github.com/raulcorreia7/bof3-enhanced/releases/latest) ·
+[Downloads Hub](https://github.com/raulcorreia7/bof3-downloads)
 
-Optional `.pk4` packs for *Breath of Fire III* Enhanced. Classic does not load mod packs. Bring your own US PlayStation disc image (`SLUS-00422`); no game assets are distributed here.
+Optional `.pk4` packs for *Breath of Fire III* Enhanced. Classic does not load mod packs. Bring your
+own US PlayStation disc image (`SLUS-00422`); no game assets are distributed here.
 
 ## Installation
 
-1. Download the `.pk4` files you want from the [latest release](https://github.com/raulcorreia7/bof3-mods/releases/latest) and verify them against the release checksum manifest (`SHA256SUMS` through v0.3.0; future releases use `SHA256SUMS.txt`).
-2. Copy the `.pk4` files into the `mods/` folder beside `bof3-enhanced` (leave the `.pk4` archives intact; do not unzip them).
-3. Launch Enhanced, open **Gameplay → Mods**, and enable the packs you want.
+1. Download the `.pk4` files you want from the
+   [latest release](https://github.com/raulcorreia7/bof3-mods/releases/latest) and verify them
+   against the release checksum manifest (`SHA256SUMS` through v0.3.0; future releases use
+   `SHA256SUMS.txt`).
+1. Copy the `.pk4` files into the `mods/` folder beside `bof3-enhanced` (leave the `.pk4` archives
+   intact; do not unzip them).
+1. Launch Enhanced, open **Gameplay → Mods**, and enable the packs you want.
 
-> **Languages**: Official Enhanced desktop releases do not bundle `languages/languages.pk4`. To enable menu translations (13 menu languages), copy `languages.pk4` into `languages/` beside the Enhanced executable, restart, and select your language in **Gameplay → Language**. Menu languages are not selectable mods under **Gameplay → Mods**. The current catalogs cover the older 397-string menu catalog, so new 0.6 settings may fall back to English.
+> **Languages**: Official Enhanced desktop releases do not bundle `languages/languages.pk4`. To
+> enable menu translations (13 menu languages), copy `languages.pk4` into `languages/` beside the
+> Enhanced executable, restart, and select your language in **Gameplay → Language**. Menu languages
+> are not selectable mods under **Gameplay → Mods**. The current catalogs cover the older 397-string
+> menu catalog, so new 0.6 settings may fall back to English.
 
-The optional `remaster.zip` contains `mods/remaster.pk4` plus the offline Remaster generator.
-New packs use the unified base version `1` (`schema = 1` / `schema_version = 1`). Extract the kit and
+The optional `remaster.zip` contains `mods/remaster.pk4` plus the offline Remaster generator. New
+packs use the unified base version `1` (`schema = 1` / `schema_version = 1`). Extract the kit and
 follow its `README.md`.
 
 ## Updating or removing a pack
 
 1. Disable the pack in **Gameplay → Mods** and close Enhanced.
-2. Replace or delete the `.pk4` file in `mods/`.
-3. Restart Enhanced and re-enable the pack if updated.
+1. Replace or delete the `.pk4` file in `mods/`.
+1. Restart Enhanced and re-enable the pack if updated.
 
 ## Official packs
 
-| Pack | Type | Description |
-| --- | --- | --- |
-| `battle-chain.pk4` | Luau v1 script | Consecutive-win reward chain with pity ramps |
-| `elite-affixes.pk4` | Luau v1 script | Elite affixes on non-boss random encounters |
-| `field-triage.pk4` | Luau v1 script | Post-battle field recovery helper |
-| `haptic-feedback.pk4` | Luau v1 script | Controller rumble cues for gameplay and UI events |
-| `master-guard.pk4` | Luau v1 script | Master stat protection, faster lessons and Examine odds |
-| `second-wind.pk4` | Luau v1 script | Low-HP comeback recovery mechanic |
-| `seeded-remix.pk4` | Luau v1 script | Seeded omens, shop price swings and larger stacks |
-| `shared-training.pk4` | Luau v1 script | Bench party experience sharing |
-| `tactical-hard.pk4` | Luau script | Tougher enemies and tactical victory loot |
-| `languages.pk4` | Overlay languages | 13 menu language catalogs with regional font sheets |
+| Pack                  | Type              | Description                                             |
+| --------------------- | ----------------- | ------------------------------------------------------- |
+| `battle-chain.pk4`    | Luau v1 script    | Consecutive-win reward chain with pity ramps            |
+| `elite-affixes.pk4`   | Luau v1 script    | Elite affixes on non-boss random encounters             |
+| `field-triage.pk4`    | Luau v1 script    | Post-battle field recovery helper                       |
+| `haptic-feedback.pk4` | Luau v1 script    | Controller rumble cues for gameplay and UI events       |
+| `master-guard.pk4`    | Luau v1 script    | Master stat protection, faster lessons and Examine odds |
+| `second-wind.pk4`     | Luau v1 script    | Low-HP comeback recovery mechanic                       |
+| `seeded-remix.pk4`    | Luau v1 script    | Seeded omens, shop price swings and larger stacks       |
+| `shared-training.pk4` | Luau v1 script    | Bench party experience sharing                          |
+| `tactical-hard.pk4`   | Luau v1 script    | Tougher enemies and tactical victory loot               |
+| `languages.pk4`       | Overlay languages | 13 menu language catalogs with regional font sheets     |
 
 The legacy `themes.pk4` ("Overlay themes") bundle has been retired from `catalog.toml`. Custom user
 theme packs remain supported locally in Enhanced.
@@ -45,7 +56,7 @@ theme packs remain supported locally in Enhanced.
 Opening movie video binaries are never bundled in Enhanced desktop/Android releases or stored in
 this repository. When an optional `opening-60fps.pk4` release asset is published, register it in
 `catalog.toml` using the unified base schema (`schema = 1`, `category = "movie"`,
-`restart_required = true`, archive <= 256 MiB) generated by `bof3-modpacks/opening_pack.py`:
+`restart_required = true`, archive \<= 256 MiB) generated by `bof3-modpacks/opening_pack.py`:
 
 ```toml
 [[packs]]
