@@ -21,8 +21,9 @@ checkout as a workspace.
 - **Unified catalog schema:** `catalog.toml` declares both `schema = 1` and `version = 1` so new
   readers and existing v0.6.4 clients share the same catalog. Each `[[packs]]` entry carries
   `version`, `category`, `schema = 1`, HTTPS release `url`, lowercase 64-hex `sha256`, and `bytes`.
-- **Retired bundle:** `themes` (`themes.pk4`) is removed from `catalog.toml`; custom user theme
-  packs remain supported locally by Enhanced.
+- **Retired packs:** `themes` (`themes.pk4`) and `haptic-feedback` (`haptic-feedback.pk4`) are
+  retired and rejected by `tools/doctor.py`. Custom user theme packs remain supported locally by
+  Enhanced; controller haptics are handled natively by Enhanced.
 - **Optional 60fps opening movie packs:** Never commit video binaries or placeholder URLs into live
   `[[packs]]`. Use `opening_pack.py` from `bof3-modpacks` to compute the SHA-256 and emit the
   `category = "movie"`, `restart_required = true` entry (256 MiB limit).

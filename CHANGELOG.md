@@ -18,7 +18,14 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Changed
 
 - Refreshed `catalog.toml` with `v0.4.0-rc.1` download URLs, reproducible SHA-256 digests and exact
-  byte counts for all 13 official packs.
+  byte counts for all 12 official packs.
+- Updated `tools/doctor.py` to reject retired `haptic-feedback` alongside `themes`.
+
+### Removed
+
+- Retired `haptic-feedback.pk4` from `catalog.toml` and `README.md`; controller haptics are handled
+  natively by Enhanced's multi-phase haptics engine, `schema = 1` TOML profiles, and the
+  `haptics.play` scripting API.
 
 ## [0.3.0] - 2026-12-20
 
