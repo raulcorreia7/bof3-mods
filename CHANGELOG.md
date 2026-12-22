@@ -7,6 +7,19 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.4.0-rc.1] - 2026-12-22
+
+### Added
+
+- Added `brightmaps.pk4` (default enabled), `modern-atmosphere.pk4` and `widescreen-hud.pk4`
+  (default enabled) to `catalog.toml` and `README.md`.
+- Added optional boolean `default_enabled` validation to `tools/doctor.py`.
+
+### Changed
+
+- Refreshed `catalog.toml` with `v0.4.0-rc.1` download URLs, reproducible SHA-256 digests and exact
+  byte counts for all 13 official packs.
+
 ## [0.3.0] - 2026-12-20
 
 ### Added
@@ -116,4 +129,5 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 [0.2.0]: https://github.com/raulcorreia7/bof3-mods/compare/v0.1.1...v0.2.0
 [0.2.1]: https://github.com/raulcorreia7/bof3-mods/compare/v0.2.0...v0.2.1
 [0.3.0]: https://github.com/raulcorreia7/bof3-mods/compare/v0.2.1...v0.3.0
-[unreleased]: https://github.com/raulcorreia7/bof3-mods/compare/v0.3.0...HEAD
+[0.4.0-rc.1]: https://github.com/raulcorreia7/bof3-mods/compare/v0.3.0...v0.4.0-rc.1
+[unreleased]: https://github.com/raulcorreia7/bof3-mods/compare/v0.4.0-rc.1...HEAD

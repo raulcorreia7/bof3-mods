@@ -108,6 +108,11 @@ def validate_catalog(catalog_path: Path, readme_path: Path) -> list[str]:
         if isinstance(size, bool) or not isinstance(size, int) or size <= 0:
             errors.append(f"{label}: bytes must be a positive integer (got {size!r})")
 
+        if "default_enabled" in pack and not isinstance(pack["default_enabled"], bool):
+            errors.append(
+                f"{label}: default_enabled must be a boolean (got {pack['default_enabled']!r})"
+            )
+
         if readme_text and f"`{pack_id}.pk4`" not in readme_text:
             errors.append(
                 f"{label}: `{pack_id}.pk4` is not listed in {readme_path.name}"

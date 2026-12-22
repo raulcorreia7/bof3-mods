@@ -35,18 +35,21 @@ follow its `README.md`.
 
 ## Official packs
 
-| Pack                  | Type              | Description                                             |
-| --------------------- | ----------------- | ------------------------------------------------------- |
-| `battle-chain.pk4`    | Luau v1 script    | Consecutive-win reward chain with pity ramps            |
-| `elite-affixes.pk4`   | Luau v1 script    | Elite affixes on non-boss random encounters             |
-| `field-triage.pk4`    | Luau v1 script    | Post-battle field recovery helper                       |
-| `haptic-feedback.pk4` | Luau v1 script    | Controller rumble cues for gameplay and UI events       |
-| `master-guard.pk4`    | Luau v1 script    | Master stat protection, faster lessons and Examine odds |
-| `second-wind.pk4`     | Luau v1 script    | Low-HP comeback recovery mechanic                       |
-| `seeded-remix.pk4`    | Luau v1 script    | Seeded omens, shop price swings and larger stacks       |
-| `shared-training.pk4` | Luau v1 script    | Bench party experience sharing                          |
-| `tactical-hard.pk4`   | Luau v1 script    | Tougher enemies and tactical victory loot               |
-| `languages.pk4`       | Overlay languages | 13 menu language catalogs with regional font sheets     |
+| Pack                    | Type              | Description                                                               |
+| ----------------------- | ----------------- | ------------------------------------------------------------------------- |
+| `battle-chain.pk4`      | Luau v1 script    | Consecutive-win reward chain with pity ramps                              |
+| `brightmaps.pk4`        | Data pack         | Spectral brightmap rules and lighting mappings (default enabled)          |
+| `elite-affixes.pk4`     | Luau v1 script    | Elite affixes on non-boss random encounters                               |
+| `field-triage.pk4`      | Luau v1 script    | Post-battle field recovery helper                                         |
+| `haptic-feedback.pk4`   | Luau v1 script    | Controller rumble cues for gameplay and UI events                         |
+| `master-guard.pk4`      | Luau v1 script    | Master stat protection, faster lessons and Examine odds                   |
+| `modern-atmosphere.pk4` | Data pack         | Data-driven lighting, weather and particle presets for seven iconic areas |
+| `second-wind.pk4`       | Luau v1 script    | Low-HP comeback recovery mechanic                                         |
+| `seeded-remix.pk4`      | Luau v1 script    | Seeded omens, shop price swings and larger stacks                         |
+| `shared-training.pk4`   | Luau v1 script    | Bench party experience sharing                                            |
+| `tactical-hard.pk4`     | Luau v1 script    | Tougher enemies and tactical victory loot                                 |
+| `widescreen-hud.pk4`    | Data pack         | Aspect-aware Hor+ HUD layouts and 9-slice UI skins (default enabled)      |
+| `languages.pk4`         | Overlay languages | 13 menu language catalogs with regional font sheets                       |
 
 The legacy `themes.pk4` ("Overlay themes") bundle has been retired from `catalog.toml`. Custom user
 theme packs remain supported locally in Enhanced.
