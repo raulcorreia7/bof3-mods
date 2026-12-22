@@ -16,13 +16,13 @@ The optional `remaster.zip` contains `mods/remaster.pk4` plus the offline Remast
 New packs use the unified base version `1` (`schema = 1` / `schema_version = 1`). Extract the kit and
 follow its `README.md`.
 
-## Updating or Removing a Pack
+## Updating or removing a pack
 
 1. Disable the pack in **Gameplay → Mods** and close Enhanced.
 2. Replace or delete the `.pk4` file in `mods/`.
 3. Restart Enhanced and re-enable the pack if updated.
 
-## Official Packs
+## Official packs
 
 | Pack | Type | Description |
 | --- | --- | --- |
@@ -59,6 +59,23 @@ restart_required = true
 url = "https://github.com/raulcorreia7/bof3-mods/releases/download/<tag>/opening-60fps.pk4"
 sha256 = "<64-char-sha256>"
 bytes = 0
+```
+
+## Maintainers
+
+Run the catalog and repository checks locally before opening a pull request:
+
+```sh
+make doctor
+make validate
+make check
+```
+
+On Windows without `make`, run Python directly:
+
+```powershell
+python tools/doctor.py --doctor
+python tools/doctor.py --validate
 ```
 
 [Contributor workflow and engineering rules](CONTRIBUTING.md) · [Agent guide](AGENTS.md)

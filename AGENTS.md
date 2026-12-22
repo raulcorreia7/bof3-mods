@@ -12,7 +12,8 @@ checkout as a workspace.
   Enhanced runtime, then publish here with release notes from `CHANGELOG.md`.
 - Retail game fixes belong in `bof3-decomp` `main` via pull request first, then sync through
   `bof3-decomp` `enhanced` into the ports.
-- Follow [CONTRIBUTING.md](CONTRIBUTING.md) for pack and engineering rules.
+- Follow [CONTRIBUTING.md](CONTRIBUTING.md) for pack and engineering rules; run `make doctor` and
+  `make check` (or `python3 tools/doctor.py --validate`) before opening a PR.
 - Never commit game data, retail assets, local paths, or generated build output.
 
 ## Current architecture and breadcrumbs
