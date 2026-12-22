@@ -2,8 +2,8 @@
 
 All notable changes to this project will be documented in this file.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project
+adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
@@ -13,8 +13,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Added six script packs: Battle Chain, Elite Affixes, Haptic Feedback, Master Guard, Seeded Remix
   and Tactical Hard Mode. All nine script packs use strict named-type Luau and deflated archives.
-- Added the 4× texture pack builder (`texture_pack.py`) and canonical `schema_version = 2`
-  Remaster profiles in `remaster.zip`.
+- Added the 4× texture pack builder (`texture_pack.py`) and canonical `schema_version = 2` Remaster
+  profiles in `remaster.zip`.
 
 ### Changed
 
@@ -48,9 +48,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - The 13 menu languages now ship as one `languages.pk4` bundle instead of 13 per-language packs.
   Entry IDs stay `locale-*`, so saved choices are unchanged. The bundle is not a Mod Store pack.
-- The six overlay themes now ship as one `themes.pk4` bundle instead of six per-theme packs.
-  Entry IDs stay the former pack IDs, so saved theme choices are unchanged. The bundle is not a
-  Mod Store pack; Enhanced reads bundle entries in `mods/` next to the single packs.
+- The six overlay themes now ship as one `themes.pk4` bundle instead of six per-theme packs. Entry
+  IDs stay the former pack IDs, so saved theme choices are unchanged. The bundle is not a Mod Store
+  pack; Enhanced reads bundle entries in `mods/` next to the single packs.
 - Bounty pays more as the road goes on: the base bonus grows at battles 40 and 80, High-stakes
   contracts upgrade more often, and their premium keeps doubling to rank six.
 - Shared Training now pays every survivor the full solo EXP share, silently.
@@ -59,8 +59,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Removed
 
-- Removed Teepo Scout, Wildcard and Field Triage, the Ember Aurora and Ember Comfort profiles,
-  and Nightfall's legacy Expedition configurations. The catalog drops from 19 packs to 8.
+- Removed Teepo Scout, Wildcard and Field Triage, the Ember Aurora and Ember Comfort profiles, and
+  Nightfall's legacy Expedition configurations. The catalog drops from 19 packs to 8.
 - Auto Battle no longer pays victory drills; it starts Auto battles and warns at low HP.
 
 ## [0.1.0] - 2026-12-13
@@ -73,15 +73,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   cheat settings. Japanese, Korean, Simplified and Traditional Chinese, Russian and Polish include
   additional glyphs and font licenses. Dialogue still comes from the original disc.
 - All runtime scripts pass strict Luau analysis and reproducible pack builds.
-- Use Enhanced 0.1.0 for language selection and the in-game store. Older installations can still
-  use compatible packs manually.
+- Use Enhanced 0.1.0 for language selection and the in-game store. Older installations can still use
+  compatible packs manually.
 
 ## [0.1.0-rc.2] - 2026-12-13
 
 ### Added
 
-- The 31 archives include 18 optional packs and 13 menu languages. Enhanced RC2 already includes
-  the language set. Choose **Game → Language** to switch offline.
+- The 31 archives include 18 optional packs and 13 menu languages. Enhanced RC2 already includes the
+  language set. Choose **Game → Language** to switch offline.
 - Each language covers 337 keys. Japanese, Korean, Simplified and Traditional Chinese, Russian and
   Polish include additional glyphs and font licenses. Dialogue still comes from the original disc.
 - Field Triage restores HP and AP after hard battles. Shared Training offsets part of the EXP split
@@ -100,8 +100,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Six portable scripts can run together. Nightfall adds six vows, shrines, escalating challenges
-  and seeded events. Teepo Scout, Bounty, Wildcard, Auto Battle and Second Wind work independently.
+- Six portable scripts can run together. Nightfall adds six vows, shrines, escalating challenges and
+  seeded events. Teepo Scout, Bounty, Wildcard, Auto Battle and Second Wind work independently.
 - Five selectable Ember profiles cover 2× and 4× rendering, selective glow, flash reduction and
   contrast-adaptive sharpening. Profiles restore previous settings when disabled.
 - Five overlay themes include Christmas and 30th Anniversary with separate pixel textures inside
@@ -109,11 +109,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Enhanced desktop RC1 supports live selection. Older direct plugin launches still work for
   compatible hooks. Use a separate save folder for a modded run.
 
-[unreleased]: https://github.com/raulcorreia7/bof3-mods/compare/v0.3.0...HEAD
-[0.3.0]: https://github.com/raulcorreia7/bof3-mods/compare/v0.2.1...v0.3.0
-[0.2.1]: https://github.com/raulcorreia7/bof3-mods/compare/v0.2.0...v0.2.1
-[0.2.0]: https://github.com/raulcorreia7/bof3-mods/compare/v0.1.1...v0.2.0
-[0.1.1]: https://github.com/raulcorreia7/bof3-mods/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/raulcorreia7/bof3-mods/compare/v0.1.0-rc.2...v0.1.0
-[0.1.0-rc.2]: https://github.com/raulcorreia7/bof3-mods/compare/v0.1.0-rc.1...v0.1.0-rc.2
 [0.1.0-rc.1]: https://github.com/raulcorreia7/bof3-mods/releases/tag/v0.1.0-rc.1
+[0.1.0-rc.2]: https://github.com/raulcorreia7/bof3-mods/compare/v0.1.0-rc.1...v0.1.0-rc.2
+[0.1.1]: https://github.com/raulcorreia7/bof3-mods/compare/v0.1.0...v0.1.1
+[0.2.0]: https://github.com/raulcorreia7/bof3-mods/compare/v0.1.1...v0.2.0
+[0.2.1]: https://github.com/raulcorreia7/bof3-mods/compare/v0.2.0...v0.2.1
+[0.3.0]: https://github.com/raulcorreia7/bof3-mods/compare/v0.2.1...v0.3.0
+[unreleased]: https://github.com/raulcorreia7/bof3-mods/compare/v0.3.0...HEAD
