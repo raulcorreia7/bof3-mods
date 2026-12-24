@@ -102,4 +102,4 @@ python tools/doctor.py --validate
 
 ## License
 
-The MIT + NO CLAUDE License (MITNC-1.0). See [LICENSE](LICENSE).
+CC0-1.0. See [LICENSE](LICENSE).
