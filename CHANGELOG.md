@@ -7,6 +7,12 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- Rewrote the `README.md` quick start around the in-game mod store, dropped the outdated claim that
+  Enhanced releases do not bundle `languages.pk4` (they now include the 13-language pack), and moved
+  the opening movie catalog entry into a collapsible block.
+
 ## [0.4.0-rc.1] - 2026-12-22
 
 ### Added
