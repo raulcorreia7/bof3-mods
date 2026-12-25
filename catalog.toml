@@ -8,7 +8,7 @@ description = "Build a 1.0x-1.5x battle win chain (resets on flee/defeat/rest) w
 version = "1.0.0"
 category = "gameplay"
 schema = 1
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/battle-chain.pk4"
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0/battle-chain.pk4"
 sha256 = "2723c0f81adc71764b14fdb8c41685221047402c964b878199da2e35dc72d4ad"
 bytes = 1785
 
@@ -20,9 +20,9 @@ version = "1.0.0"
 category = "brightmaps"
 schema = 1
 default_enabled = true
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/brightmaps.pk4"
-sha256 = "8e496acefc2d7cc8ac763957bbe5e5a7ed6ad320123572d578ba8dcbdc7f958d"
-bytes = 15816
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0/brightmaps.pk4"
+sha256 = "731d95813ad3338c1ee0ee80df9d808b48540a121d15bca37f1b2044fbbe2b78"
+bytes = 15764
 
 [[packs]]
 id = "elite-affixes"
@@ -31,7 +31,7 @@ description = "12% of non-boss random battles promote one foe into a readable 1-
 version = "1.0.0"
 category = "gameplay"
 schema = 1
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/elite-affixes.pk4"
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0/elite-affixes.pk4"
 sha256 = "4cbaa1f30888be71c48c5e4beafe94a2d917b667af8f70613d23b1d11e4ed7db"
 bytes = 2815
 
@@ -42,7 +42,7 @@ description = "Recover HP and AP after hard fights, or receive a healing item wh
 version = "1.0.0"
 category = "gameplay"
 schema = 1
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/field-triage.pk4"
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0/field-triage.pk4"
 sha256 = "c355ee0aa152db31ade0583cebfc7cf900eb76c0606cd83ac1d578800abc65f1"
 bytes = 1147
 
@@ -53,9 +53,9 @@ description = "Menu languages: English, Portuguese, German, French, Italian, Spa
 version = "1.0.0"
 category = "language"
 schema = 1
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/languages.pk4"
-sha256 = "d86629d2b9cb30998f6556409223b221d1ca97e8ff698d8c9d41826307533732"
-bytes = 160020
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0/languages.pk4"
+sha256 = "0a9d11f3432ed43266eda75208e15f757711d62c1c6e250248d27aff435de663"
+bytes = 322609
 
 [[packs]]
 id = "master-guard"
@@ -64,7 +64,7 @@ description = "Protect Master level-up stat gains, speed Master lessons, learn a
 version = "1.0.0"
 category = "gameplay"
 schema = 1
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/master-guard.pk4"
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0/master-guard.pk4"
 sha256 = "3dc527c21efeedc9f841da72333ed8b505c2ae123a24f5423187b58390c417c7"
 bytes = 1631
 
@@ -75,9 +75,21 @@ description = "Data-driven lighting, weather, and particle presets for seven ico
 version = "1.0.0"
 category = "atmosphere"
 schema = 1
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/modern-atmosphere.pk4"
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0/modern-atmosphere.pk4"
 sha256 = "77bf39abfbb2736eb88264ce78f2af65510b36bfabbfd7173e785e448182b95c"
 bytes = 4440
+
+[[packs]]
+id = "opening-60fps"
+name = "Opening Movie 60fps"
+description = "Optional 60fps 1080p MPEG-1 opening movie pack."
+version = "1.0.0"
+category = "movie"
+schema = 1
+restart_required = true
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0/opening-60fps.pk4"
+sha256 = "8a4a8255d1d360413dd38b2878b6db4a50d3fd9dd29dda78dfac2468dbd2f7c8"
+bytes = 20080688
 
 [[packs]]
 id = "second-wind"
@@ -86,7 +98,7 @@ description = "Restore party HP and AP after victory, with a chance of a consuma
 version = "1.0.0"
 category = "gameplay"
 schema = 1
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/second-wind.pk4"
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0/second-wind.pk4"
 sha256 = "c4e925e6effb7be7901d606ab8c508e3e66ec8104438cd054bdfc1fe22c404eb"
 bytes = 1070
 
@@ -97,7 +109,7 @@ description = "Seeded area omens, deterministic shop price swings, and expanded 
 version = "1.1.0"
 category = "gameplay"
 schema = 1
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/seeded-remix.pk4"
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0/seeded-remix.pk4"
 sha256 = "dea0754c202948652624e9c3add5b35f85c3eec0877e59f0ac5fc6689f1c02c9"
 bytes = 2790
 
@@ -108,7 +120,7 @@ description = "Give every surviving party member a solo winner's share of battle
 version = "1.0.0"
 category = "gameplay"
 schema = 1
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/shared-training.pk4"
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0/shared-training.pk4"
 sha256 = "4fdf0d1c5382583322fce0f03eaf2a9619ece500e4d1dfe7756f59e8976a14b1"
 bytes = 788
 
@@ -119,7 +131,7 @@ description = "Tougher foes, higher damage caps, sharper enemy strikes, stronger
 version = "1.0.0"
 category = "gameplay"
 schema = 1
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/tactical-hard.pk4"
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0/tactical-hard.pk4"
 sha256 = "b13cdea380b109aee9d3a0216630939d28efc9a2bc37b0064370affaa8eefdf6"
 bytes = 2129
 
@@ -131,6 +143,6 @@ version = "1.0.0"
 category = "ui"
 schema = 1
 default_enabled = true
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0-rc.1/widescreen-hud.pk4"
-sha256 = "34a61eb95e759421798d44e96c0267096075ed82ece2c96101de9cc24267d3d2"
-bytes = 6160
+url = "https://github.com/raulcorreia7/bof3-mods/releases/download/v0.4.0/widescreen-hud.pk4"
+sha256 = "ad773651f455711ba226afc08dbff238256c9a5e2a097e906d42afed9f538f84"
+bytes = 5344

@@ -6,8 +6,8 @@
 
 Optional `.pk4` packs for *Breath of Fire III* Enhanced: gameplay scripts, lighting and weather
 data, and widescreen layouts. This repository holds the catalog behind Enhanced's mod store. Classic
-does not load mod packs. Bring your own US PlayStation disc image (`SLUS-00422`); no game assets are
-distributed here.
+does not load mod packs. Bring your own US PlayStation disc image (`SLUS-00422`) to play Enhanced;
+no retail disc tracks or executables are distributed here.
 
 ## Quick start
 
@@ -42,6 +42,7 @@ and follow its `README.md`. New packs use the unified base version `1` (`schema 
 | `field-triage.pk4`      | Luau v1 script    | Post-battle field recovery helper                                         |
 | `master-guard.pk4`      | Luau v1 script    | Master stat protection, faster lessons and Examine odds                   |
 | `modern-atmosphere.pk4` | Data pack         | Data-driven lighting, weather and particle presets for seven iconic areas |
+| `opening-60fps.pk4`     | Movie pack        | Optional 60fps 1080p MPEG-1 opening movie (restart required)              |
 | `second-wind.pk4`       | Luau v1 script    | Low-HP comeback recovery mechanic                                         |
 | `seeded-remix.pk4`      | Luau v1 script    | Seeded omens, shop price swings and larger stacks                         |
 | `shared-training.pk4`   | Luau v1 script    | Bench party experience sharing                                            |
@@ -56,30 +57,14 @@ supported locally in Enhanced.
 
 ## Optional 60fps opening movie pack
 
-The opening movie is never bundled in Enhanced releases or stored here. When an optional
-`opening-60fps.pk4` release asset is published, register it in `catalog.toml`. Generate the pack
-with `bof3-modpacks/opening_pack.py`.
+The opening movie is never bundled in Enhanced desktop or Android releases or stored in Git. Install
+`opening-60fps.pk4` directly from **Gameplay → Mods → Browse** (or copy it from the
+[latest release](https://github.com/raulcorreia7/bof3-mods/releases/latest) into `mods/`), select
+`auto` or `1080` under **Display → Opening Movie**, and restart Enhanced.
 
-<details>
-<summary>Catalog entry for the opening pack</summary>
-
-```toml
-[[packs]]
-id = "opening-60fps"
-name = "Opening Movie 60fps"
-description = "Optional 60fps MPEG-1 opening movie pack."
-version = "1.0.0"
-category = "movie"
-schema = 1
-restart_required = true
-url = "https://github.com/raulcorreia7/bof3-mods/releases/download/<tag>/opening-60fps.pk4"
-sha256 = "<64-char-sha256>"
-bytes = 0
-```
-
-The archive must stay at or below 256 MiB.
-
-</details>
+Standalone raw 1080p 60fps video assets (`opening-1080p-60fps.mp4`, `opening-1080p-60fps.webm`, and
+the Enhanced MPEG-1 stream `opening-1080.mpg`) are also attached directly to the release for
+standalone playback or custom packs built with `bof3-modpacks/opening_pack.py` (256 MiB pack limit).
 
 ## Maintainers
 
