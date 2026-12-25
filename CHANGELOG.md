@@ -7,11 +7,20 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-25
+
+### Added
+
+- Added the optional `opening-60fps.pk4` 1080p 60fps MPEG-1 opening movie pack to `catalog.toml` and
+  `README.md`, plus standalone raw 1080p 60fps video release assets (`opening-1080p-60fps.mp4`,
+  `opening-1080p-60fps.webm`, and `opening-1080.mpg`).
+
 ### Changed
 
-- Rewrote the `README.md` quick start around the in-game mod store, dropped the outdated claim that
-  Enhanced releases do not bundle `languages.pk4` (they now include the 13-language pack), and moved
-  the opening movie catalog entry into a collapsible block.
+- Refreshed `languages.pk4`, `brightmaps.pk4`, and `widescreen-hud.pk4` from `bof3-modpacks` 0.6.1
+  and pinned all 13 `catalog.toml` pack URLs, SHA-256 digests, and byte counts to `v0.4.0`.
+- Rewrote the `README.md` quick start around the in-game mod store and dropped the outdated claim
+  that Enhanced releases do not bundle `languages.pk4`.
 
 ## [0.4.0-rc.1] - 2026-12-22
 
@@ -142,5 +151,6 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 [0.2.0]: https://github.com/raulcorreia7/bof3-mods/compare/v0.1.1...v0.2.0
 [0.2.1]: https://github.com/raulcorreia7/bof3-mods/compare/v0.2.0...v0.2.1
 [0.3.0]: https://github.com/raulcorreia7/bof3-mods/compare/v0.2.1...v0.3.0
+[0.4.0]: https://github.com/raulcorreia7/bof3-mods/compare/v0.4.0-rc.1...v0.4.0
 [0.4.0-rc.1]: https://github.com/raulcorreia7/bof3-mods/compare/v0.3.0...v0.4.0-rc.1
-[unreleased]: https://github.com/raulcorreia7/bof3-mods/compare/v0.4.0-rc.1...HEAD
+[unreleased]: https://github.com/raulcorreia7/bof3-mods/compare/v0.4.0...HEAD
