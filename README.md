@@ -62,9 +62,9 @@ The opening movie is never bundled in Enhanced desktop or Android releases or st
 [latest release](https://github.com/raulcorreia7/bof3-mods/releases/latest) into `mods/`), select
 `auto` or `1080` under **Display → Opening Movie**, and restart Enhanced.
 
-Standalone raw 1080p 60fps video assets (`opening-1080p-60fps.mp4`, `opening-1080p-60fps.webm`, and
-the Enhanced MPEG-1 stream `opening-1080.mpg`) are also attached directly to the release for
-standalone playback or custom packs built with `bof3-modpacks/opening_pack.py` (256 MiB pack limit).
+The standalone raw 1080p 60fps video (`opening-1080p-60fps.mp4`) is also attached directly to the
+release for standalone playback or custom packs built with `bof3-modpacks/opening_pack.py` (256 MiB
+pack limit).
 
 ## Maintainers
 
