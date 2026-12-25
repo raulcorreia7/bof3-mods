@@ -12,8 +12,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ### Added
 
 - Added the optional `opening-60fps.pk4` 1080p 60fps MPEG-1 opening movie pack to `catalog.toml` and
-  `README.md`, plus standalone raw 1080p 60fps video release assets (`opening-1080p-60fps.mp4`,
-  `opening-1080p-60fps.webm`, and `opening-1080.mpg`).
+  `README.md`, plus the standalone raw 1080p 60fps video release asset (`opening-1080p-60fps.mp4`).
 
 ### Changed
 
