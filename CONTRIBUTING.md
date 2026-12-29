@@ -18,7 +18,7 @@ build tooling live in `bof3-modpacks`.
   `bof3-decomp` `enhanced` into the ports.
 
 - Keep release notes in `CHANGELOG.md`, run `make doctor` and `make check` (or
-  `python3 tools/doctor.py --validate`), and verify `SHA256SUMS` / `catalog.toml` against the
+  `python3 tools/doctor.py --validate`), and verify `SHA256SUMS.txt` / `catalog.toml` against the
   uploaded assets before reporting done.
 
 ## Engineering rules

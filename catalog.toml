@@ -49,7 +49,7 @@ bytes = 1147
 [[packs]]
 id = "languages"
 name = "Languages"
-description = "Menu languages: English, Portuguese, German, French, Italian, Spanish, Russian, Polish, Japanese, Chinese and Korean."
+description = "Menu and game text in 13 languages: English, Brazilian and European Portuguese, German, French, Italian, Spanish, Russian, Polish, Japanese, Simplified and Traditional Chinese, and Korean."
 version = "1.0.0"
 category = "language"
 schema = 1

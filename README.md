@@ -23,10 +23,10 @@ no retail disc tracks or executables are distributed here.
 To update or remove a pack, disable it in **Gameplay → Mods**, close Enhanced, replace or delete the
 `.pk4` file in `mods/`, then start Enhanced again.
 
-Menu languages are not mods. Enhanced releases already include the 13-language
-`languages/languages.pk4`, and the sources are in
-[bof3-modpacks](https://github.com/raulcorreia7/bof3-modpacks). Pick your language under **Gameplay
-→ Language**. New packs use the unified base version `1` (`schema = 1` or `schema_version = 1`).
+Enhanced releases already include the 13-language `languages/languages.pk4`, and the sources are in
+[bof3-modpacks](https://github.com/raulcorreia7/bof3-modpacks). The store also lists `languages.pk4`
+for manual installs and older builds. Pick your language under **Gameplay → Language**. New packs
+use the unified base version `1` (`schema = 1` or `schema_version = 1`).
 
 ## Official packs
 
