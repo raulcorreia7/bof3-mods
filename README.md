@@ -2,6 +2,7 @@
 
 [**Download Packs**](https://github.com/raulcorreia7/bof3-mods/releases/latest) ·
 [**Get Enhanced**](https://github.com/raulcorreia7/bof3-enhanced/releases/latest) ·
+[**Previews**](https://raulcorreia7.github.io/bof3-previews/) ·
 [Downloads Hub](https://github.com/raulcorreia7/bof3-downloads)
 
 Optional `.pk4` packs for *Breath of Fire III* Enhanced: gameplay scripts, lighting and weather
@@ -9,16 +10,15 @@ data, and widescreen layouts. This repository holds the catalog behind Enhanced'
 does not load mod packs. Bring your own US PlayStation disc image (`SLUS-00422`) to play Enhanced;
 no retail disc tracks or executables are distributed here.
 
-## Quick start
+## 30-second quick install
 
-1. In Enhanced, open **Gameplay → Mods** and install packs from the store. The official catalog
-   loads by itself.
-1. Prefer to install by hand? Download the `.pk4` files you want from the
-   [latest release](https://github.com/raulcorreia7/bof3-mods/releases/latest), check them against
-   the release checksum file (`SHA256SUMS` through v0.3.0, `SHA256SUMS.txt` after that), and copy
-   them into the `mods/` folder beside `bof3-enhanced`. Leave the archives packed; do not unzip
-   them.
-1. Enable the packs you want under **Gameplay → Mods**.
+- **Option 1 (Easiest: In-game mod store):** Open **Gameplay → Mods → Browse** in Enhanced. It loads
+  `catalog.toml` from this repository automatically for one-click install.
+- **Option 2 (One-folder manual install):** Download the `.pk4` files you want from the
+  [latest release](https://github.com/raulcorreia7/bof3-mods/releases/latest), verify them against
+  the release checksum file (`SHA256SUMS` through v0.3.0, `SHA256SUMS.txt` after that), and copy
+  them into the `mods/` folder beside `bof3-enhanced`. Leave the archives packed; do not unzip them.
+  Enable packs under **Gameplay → Mods**.
 
 To update or remove a pack, disable it in **Gameplay → Mods**, close Enhanced, replace or delete the
 `.pk4` file in `mods/`, then start Enhanced again.
@@ -26,11 +26,7 @@ To update or remove a pack, disable it in **Gameplay → Mods**, close Enhanced,
 Menu languages are not mods. Enhanced releases already include the 13-language
 `languages/languages.pk4`, and the sources are in
 [bof3-modpacks](https://github.com/raulcorreia7/bof3-modpacks). Pick your language under **Gameplay
-→ Language**.
-
-The optional `remaster.zip` holds `mods/remaster.pk4` and the offline Remaster generator. Extract it
-and follow its `README.md`. New packs use the unified base version `1` (`schema = 1` or
-`schema_version = 1`).
+→ Language**. New packs use the unified base version `1` (`schema = 1` or `schema_version = 1`).
 
 ## Official packs
 
@@ -102,4 +98,4 @@ without being merged. That repository is unaffiliated with this project.
 
 ## License
 
-CC0-1.0. See [LICENSE](LICENSE).
+MIT + NO CLAUDE License (MITNC-1.0). See [LICENSE](LICENSE).
