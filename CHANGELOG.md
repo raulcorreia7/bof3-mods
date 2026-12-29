@@ -7,6 +7,12 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- Clarified in `README.md` and `catalog.toml` that Enhanced bundles the language pack while the
+  store also lists it for older builds, and named the regional Portuguese and Chinese variants in
+  the 13-language description. Updated `CONTRIBUTING.md` to name `SHA256SUMS.txt`.
+
 ## [0.4.0] - 2026-12-25
 
 ### Added
