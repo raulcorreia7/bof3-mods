@@ -1,41 +1,75 @@
 # Agent guide
 
-This repository publishes public pack archives and `catalog.toml`; pack sources live in
-[bof3-modpacks](https://github.com/raulcorreia7/bof3-modpacks). Work in a topic branch and worktree
-outside `/tmp` (never edit a shared `main` or `enhanced` checkout, never put worktrees or build
-directories under `/tmp`, and set `core.fsmonitor=false` per worktree).
+## Repo scope, ownership, and entry points
 
-## Rules
+- `bof3-mods` publishes public pack archives and `catalog.toml`. Pack sources,
+  localization, and build tools live in
+  [bof3-modpacks](https://github.com/raulcorreia7/bof3-modpacks); the runtime lives in
+  [bof3-enhanced](https://github.com/raulcorreia7/bof3-enhanced).
+- Read [README.md](README.md) and [CONTRIBUTING.md](CONTRIBUTING.md) before changing a
+  catalog entry, archive, or release note.
+- Entry points: `make doctor`, `make validate`, `make release-check`, and `make check`
+  (`tools/doctor.py` validates catalog integrity, archives, hashes, and changelog
+  state).
+- `catalog.toml` declares `schema = 1` and `version = 1`. Each `[[packs]]` entry carries
+  `version`, `category`, `schema = 1`, an HTTPS release `url`, lowercase 64-hex
+  `sha256`, and `bytes`.
+- Retired packs (`themes`, `haptic-feedback`) are rejected by `tools/doctor.py`.
+  Optional 60fps opening movie entries use `opening_pack.py` from `bof3-modpacks` and
+  `category = "movie"` with `restart_required = true`.
 
-- Keep published pack filenames and versions stable; catalog URLs, SHA-256 digests, and byte counts
-  must match the uploaded assets.
-- Mods target [bof3-enhanced](https://github.com/raulcorreia7/bof3-enhanced), not Classic. Update
-  pack sources in `bof3-modpacks`, validate with the Enhanced runtime, then publish here with
-  release notes from `CHANGELOG.md`.
-- Retail game fixes go to [bof3-decomp](https://github.com/raulcorreia7/bof3-decomp) `main` by pull
-  request first, then sync through `enhanced` into the ports.
-- Follow [CONTRIBUTING.md](CONTRIBUTING.md). Run `make doctor` and `make check` (or
-  `python3 tools/doctor.py --validate`) before opening a PR.
-- Keep this public repository free of game data, retail assets, local paths, generated build output,
-  and private repository references.
-- **Zero sprawl (Boy Scout rule):** Reuse `Makefile` and `tools/doctor.py` instead of adding wrapper
-  scripts, and delete dead files or redundant checks when touching an area.
-- **Prose and commit hygiene:** Omit AI co-author trailers, em dashes, en dashes, and spaced double
-  hyphens; use sentence-case headings and present tense.
-- **Visual proof:** Visual pack releases link to allowlisted visual proof in
-  [bof3-previews](https://github.com/raulcorreia7/bof3-previews) (never `bof3-status`): lossless
-  WebP stills and 2x crops plus compact `>= 1280x720` `+faststart` H.264/AAC MP4 clips (`<= 3.5 MB`)
-  with original engine `--audio-out` audio only (never synthetic audio; `-an` only if genuinely
-  silent) and zero redundant GIFs.
+## Engineering and craft rules
 
-## Architecture and limits
+- Fix root causes in pack sources or catalog validation instead of patching published
+  metadata or adding compatibility shims; leave zero debt, slop, or duplication in
+  touched areas.
+- Design shallow interfaces over deep implementations. Keep functions cohesive and
+  small, target CCN `<= 15`, and never exceed 25.
+- Ablate aggressively: delete dead files, redundant scripts or wrappers, duplicate
+  checks, and low-value or tautological tests. Reuse `Makefile` and `tools/doctor.py`;
+  keep tests lean, deterministic, and behavioral.
+- Prefer the standard library and native tools (`rg`, `fd`, `ast-grep`, `python3`,
+  `git`) over new dependencies or custom wrappers.
+- Prefer explicit CLI flags and Make variables over new environment variables when
+  adding configuration.
+- Keep published pack filenames and versions stable; catalog URLs, SHA-256 digests, and
+  byte counts must match uploaded assets. Never commit video binaries or placeholder
+  URLs into live `[[packs]]`.
+- Keep crystal materials subtly reactive with hue-locked emissive glow and dielectric
+  sheen, never flat, dead, or shifted toward green or white; keep widescreen HUD and UI
+  packs 1:1 to retail BOF3 composition while modern and resolution-independent.
+- Keep prose present tense with sentence-case headings, one fact per home, and no
+  changelog or last-updated sections inside guides.
 
-- **Unified catalog schema:** `catalog.toml` declares both `schema = 1` and `version = 1` so new
-  readers and existing v0.6.4 clients share one catalog. Each `[[packs]]` entry carries `version`,
-  `category`, `schema = 1`, HTTPS release `url`, lowercase 64-hex `sha256`, and `bytes`.
-- **Retired packs:** `themes` (`themes.pk4`) and `haptic-feedback` (`haptic-feedback.pk4`) are
-  retired and rejected by `tools/doctor.py`. Removing `themes.pk4` hides it from live v0.6.4 Browse
-  Mods clients as soon as `main` updates; coordinate merges accordingly.
-- **Optional 60fps opening movie packs:** Never commit video binaries or placeholder URLs into live
-  `[[packs]]`. Use `opening_pack.py` from `bof3-modpacks` to compute the SHA-256 and emit the
-  `category = "movie"`, `restart_required = true` entry (256 MiB limit).
+## Previewing changes and PR previews
+
+- Visual pack releases link to allowlisted proof in the shared
+  [bof3-previews](https://github.com/raulcorreia7/bof3-previews) workbench, never
+  `bof3-status`.
+- Preview metadata lives in `public/previews/site.json` and
+  `public/previews/catalog.json` (`schema: 1`, `share.summary`, `share.og`, and
+  declarative `repro` steps), with media under `public/previews/`; adding or updating a
+  preview is pure data with zero code edits to the workbench.
+- In `bof3-previews`, run `make preview` for the local gallery and
+  `make preview-pr PR=<N>` to inspect a pull request bundle. Link the live track and
+  reproduction steps in release notes and pull requests.
+- Matched proofs use lossless WebP stills and 2x crops plus 6-12 second full-arc MP4
+  clips: Before lead-in, During effect and impact, then After with reaction and settle,
+  `<= 8 MB`, `+faststart` H.264/AAC with real `--audio-out` audio and zero redundant
+  GIFs.
+
+## Worktrees, gates, privacy, and commits
+
+- Work in a topic branch and worktree outside `/tmp` (`git worktree add
+  ../bof3-mods-<topic> -b <topic>`), set `core.fsmonitor=false`, and never edit shared
+  `main` or `enhanced` checkouts as a workspace.
+- Shift left with the narrowest local gates: run `make doctor`, `make validate`, and
+  `make check` before merge; keep CI and `CONTRIBUTING.md` aligned with these commands.
+- Group related edits into one consolidated pull request. Route visual, UI, and
+  adversarial QA through Astra.
+- Public privacy boundary: never commit or name game data, retail assets, local
+  filesystem paths, home directories, retail disc paths, or private repositories and
+  runner names.
+- Author commits naturally as the repository owner. Use no AI co-author trailers, no em
+  or en dashes, and no spaced double-hyphen separators. Never amend, force-push, or
+  rewrite history.
