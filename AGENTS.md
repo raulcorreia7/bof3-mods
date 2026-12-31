@@ -30,14 +30,18 @@
   keep tests lean, deterministic, and behavioral.
 - Prefer the standard library and native tools (`rg`, `fd`, `ast-grep`, `python3`,
   `git`) over new dependencies or custom wrappers.
+- Keep release records single-responsibility and data-driven with privacy-safe metadata;
+  `tools/doctor.py` is the single validator.
 - Prefer explicit CLI flags and Make variables over new environment variables when
   adding configuration.
 - Keep published pack filenames and versions stable; catalog URLs, SHA-256 digests, and
   byte counts must match uploaded assets. Never commit video binaries or placeholder
   URLs into live `[[packs]]`.
-- Keep crystal materials subtly reactive with hue-locked emissive glow and dielectric
-  sheen, never flat, dead, or shifted toward green or white; keep widescreen HUD and UI
-  packs 1:1 to retail BOF3 composition while modern and resolution-independent.
+- Keep crystal materials subtly reactive with strictly hue-locked emissive glow (`<= 2 deg`
+  drift) and dielectric Fresnel sheen without changing authored colors, never flat,
+  dead, or washed toward green or white. Keep HUD and UI packs 1:1 to retail BOF3
+  textures, CLUTs, and layout proportions while modern, accessible, moddable, and
+  resolution-independent from 4:3 to 32:9 and 1280x800.
 - Keep prose present tense with sentence-case headings, one fact per home, and no
   changelog or last-updated sections inside guides.
 
@@ -54,9 +58,9 @@
   `make preview-pr PR=<N>` to inspect a pull request bundle. Link the live track and
   reproduction steps in release notes and pull requests.
 - Matched proofs use lossless WebP stills and 2x crops plus 6-12 second full-arc MP4
-  clips: Before lead-in, During effect and impact, then After with reaction and settle,
-  `<= 8 MB`, `+faststart` H.264/AAC with real `--audio-out` audio and zero redundant
-  GIFs.
+  clips at `>= 1280x720`: Before lead-in, During effect and impact, then After with
+  reaction and settle, `<= 8 MB`, `+faststart` H.264/AAC with real `--audio-out` audio
+  and zero redundant GIFs.
 
 ## Worktrees, gates, privacy, and commits
 
