@@ -66,8 +66,7 @@
   shared `main` or `enhanced` checkouts as a workspace.
 - Shift left with the narrowest local gates: run `make doctor`, `make validate`, and `make check`
   before merge; keep CI and `CONTRIBUTING.md` aligned with these commands.
-- Group related edits into one consolidated pull request. Route visual, UI, and adversarial QA
-  through Astra.
+- Group related edits into one consolidated pull request. Use independent visual and adversarial QA.
 - Public privacy boundary: never commit or name game data, retail assets, local filesystem paths,
   home directories, retail disc paths, or private repositories and runner names.
 - Author commits naturally as the repository owner. Use no AI co-author trailers, no em or en
