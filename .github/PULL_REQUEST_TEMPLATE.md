@@ -1,5 +1,9 @@
 <!-- Title: a conventional subject, such as `fix: ...` or `docs: ...`. -->
 
+## Links
+
+<!-- Pack GitHub Discussion, preview workbench URL, and related public issues or pull requests. -->
+
 ## What
 
 <!-- One or two sentences in the present tense: what changes. -->
@@ -8,13 +12,17 @@
 
 <!-- One sentence: why the change is needed. -->
 
-## Usage and examples
+## How to reproduce
 
-<!-- Concrete `catalog.toml` entries, pack install steps, or commands. Write N/A if internal-only. -->
+<!-- Concrete `catalog.toml` entries, pack download/install steps, checksum verification, or commands. Write N/A if internal-only. -->
+
+## How to contribute
+
+<!-- Where others edit, test, or report on this work: pack guide, source repository, checks, and discussion link. -->
 
 ## Visual proof
 
-<!-- Before/after screenshots, GIFs, or short clips for visual or pack-preview changes. Write N/A otherwise. -->
+<!-- Before/after screenshots, GIFs, short clips, or workbench links for visual or pack-preview changes. Write N/A otherwise. -->
 
 ## Verification and numbers
 
