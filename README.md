@@ -10,7 +10,10 @@ data, and widescreen layouts. This repository holds the catalog behind Enhanced'
 does not load mod packs. Bring your own US PlayStation disc image (`SLUS-00422`) to play Enhanced;
 no retail disc tracks or executables are distributed here.
 
-Every official pack has a GitHub Discussion in [this repository's Discussions](https://github.com/raulcorreia7/bof3-mods/discussions); the [pack guide](https://github.com/raulcorreia7/bof3-modpacks/blob/main/docs/mods.md) lists each archive with its preview, discussion, reproduction steps, and contribution path.
+Every official pack has a GitHub Discussion in
+[this repository's Discussions](https://github.com/raulcorreia7/bof3-mods/discussions); the
+[pack guide](https://github.com/raulcorreia7/bof3-modpacks/blob/main/docs/mods.md) lists each
+archive with its preview, discussion, reproduction steps, and contribution path.
 
 ## 30-second quick install
 
@@ -32,8 +35,8 @@ use the unified base version `1` (`schema = 1` or `schema_version = 1`).
 
 ## Official packs
 
-| Pack                    | Type              | Description                                                               | Discuss |
-| ----------------------- | ----------------- | ------------------------------------------------------------------------- | ------- |
+| Pack                    | Type              | Description                                                               | Discuss                                                         |
+| ----------------------- | ----------------- | ------------------------------------------------------------------------- | --------------------------------------------------------------- |
 | `battle-chain.pk4`      | Luau v1 script    | Consecutive-win reward chain with pity ramps                              | [#17](https://github.com/raulcorreia7/bof3-mods/discussions/17) |
 | `brightmaps.pk4`        | Data pack         | Spectral brightmap rules and lighting mappings (default enabled)          | [#18](https://github.com/raulcorreia7/bof3-mods/discussions/18) |
 | `elite-affixes.pk4`     | Luau v1 script    | Elite affixes on non-boss random encounters                               | [#19](https://github.com/raulcorreia7/bof3-mods/discussions/19) |
@@ -64,11 +67,22 @@ The standalone raw 1080p 60fps video (`opening-1080p-60fps.mp4`) is also attache
 release for standalone playback or custom packs built with `bof3-modpacks/opening_pack.py` (256 MiB
 pack limit).
 
+## Previews
+
+- [BOF3 Previews workbench](https://raulcorreia7.github.io/bof3-previews/): live before/after
+  captures for the mod store UI, lighting, and locales.
+- No preview image is committed in this repository.
+
 ## Maintainers
 
-Run the catalog and repository checks locally before opening a pull request:
+Clone the repository and run the catalog and repository checks locally before opening a pull
+request. Python 3.11+ and `git` are required. The catalog checks use the Python standard library;
+`make release-check` uses `kacl-cli` when installed or the pinned `uvx` fallback, and the repository
+ships no lockfile.
 
 ```sh
+git clone https://github.com/raulcorreia7/bof3-mods.git
+cd bof3-mods
 make doctor
 make validate
 make check
