@@ -37,11 +37,12 @@
 - Keep published pack filenames and versions stable; catalog URLs, SHA-256 digests, and
   byte counts must match uploaded assets. Never commit video binaries or placeholder
   URLs into live `[[packs]]`.
-- Keep crystal materials subtly reactive with strictly hue-locked emissive glow (`<= 2 deg`
-  drift) and dielectric Fresnel sheen without changing authored colors, never flat,
-  dead, or washed toward green or white. Keep HUD and UI packs 1:1 to retail BOF3
-  textures, CLUTs, and layout proportions while modern, accessible, moddable, and
-  resolution-independent from 4:3 to 32:9 and 1280x800.
+- Keep crystal materials subtly reactive with hue-locked emissive glow (`<= 2 deg` drift)
+  and dielectric Fresnel sheen, never changing authored colors, flat, dead, or green/white.
+- Keep HUD and UI packs entirely 1:1 to retail BOF3 behavior, look, sound, and feel,
+  including navigation, cursor cadence, authentic SPU SFX, real disc textures, and CLUTs;
+  layer modern, accessible, moddable, resolution-independent capabilities for 4:3 to
+  32:9 and 1280x800 cleanly on top.
 - Keep prose present tense with sentence-case headings, one fact per home, and no
   changelog or last-updated sections inside guides.
 
