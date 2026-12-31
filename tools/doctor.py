@@ -14,8 +14,23 @@ ROOT = Path(__file__).resolve().parent.parent
 RELEASE_PREFIX = "https://github.com/raulcorreia7/bof3-mods/releases/download/"
 SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
 PLACEHOLDER_RE = re.compile(r"<[^>]+>")
+TAG_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 REQUIRED_FILES = ("catalog.toml", "README.md", "CHANGELOG.md", "LICENSE")
-RETIRED_PACK_IDS = frozenset({"themes", "haptic-feedback"})
+RETIRED_PACK_IDS = frozenset(
+    {
+        "themes",
+        "haptic-feedback",
+        "battle-chain",
+        "elite-affixes",
+        "field-triage",
+        "master-guard",
+        "modern-atmosphere",
+        "second-wind",
+        "seeded-remix",
+        "shared-training",
+        "tactical-hard",
+    }
+)
 REQUIRED_PACK_KEYS = (
     "id",
     "name",
@@ -23,6 +38,9 @@ REQUIRED_PACK_KEYS = (
     "version",
     "category",
     "schema",
+    "default_enabled",
+    "tags",
+    "conflicts",
     "url",
     "sha256",
     "bytes",
@@ -70,6 +88,8 @@ def validate_catalog(catalog_path: Path, readme_path: Path) -> list[str]:
         readme_path.read_text(encoding="utf-8") if readme_path.is_file() else ""
     )
     seen_ids: set[str] = set()
+    seen_categories: dict[str, str] = {}
+    conflicts_by_id: dict[str, list[str]] = {}
     for idx, pack in enumerate(packs):
         if not isinstance(pack, dict):
             errors.append(f"packs[{idx}] must be a table")
@@ -92,6 +112,17 @@ def validate_catalog(catalog_path: Path, readme_path: Path) -> list[str]:
             errors.append(f"{label}: duplicate pack id '{pack_id}'")
         seen_ids.add(pack_id)
 
+        category = pack.get("category")
+        if not isinstance(category, str) or not category:
+            errors.append(f"{label}: category must be a non-empty string")
+        elif category in seen_categories:
+            errors.append(
+                f"{label}: category '{category}' already owned by "
+                f"'{seen_categories[category]}'"
+            )
+        else:
+            seen_categories[category] = pack_id
+
         if pack.get("schema") != 1:
             errors.append(f"{label}: schema must be 1 (got {pack.get('schema')!r})")
 
@@ -109,15 +140,47 @@ def validate_catalog(catalog_path: Path, readme_path: Path) -> list[str]:
         if isinstance(size, bool) or not isinstance(size, int) or size <= 0:
             errors.append(f"{label}: bytes must be a positive integer (got {size!r})")
 
-        if "default_enabled" in pack and not isinstance(pack["default_enabled"], bool):
+        if not isinstance(pack.get("default_enabled"), bool):
             errors.append(
-                f"{label}: default_enabled must be a boolean (got {pack['default_enabled']!r})"
+                f"{label}: default_enabled must be a boolean "
+                f"(got {pack.get('default_enabled')!r})"
             )
+
+        tags = pack.get("tags")
+        if (
+            not isinstance(tags, list)
+            or not tags
+            or any(not isinstance(tag, str) or not TAG_RE.match(tag) for tag in tags)
+            or len(set(tags)) != len(tags)
+        ):
+            errors.append(
+                f"{label}: tags must be a non-empty list of unique lowercase slugs"
+            )
+
+        conflicts = pack.get("conflicts")
+        if (
+            not isinstance(conflicts, list)
+            or any(not isinstance(item, str) or not item for item in conflicts)
+            or len(set(conflicts)) != len(conflicts)
+            or pack_id in conflicts
+        ):
+            errors.append(f"{label}: conflicts must be a list of other pack ids")
+        else:
+            conflicts_by_id[pack_id] = conflicts
 
         if readme_text and f"`{pack_id}.pk4`" not in readme_text:
             errors.append(
                 f"{label}: `{pack_id}.pk4` is not listed in {readme_path.name}"
             )
+
+    for pack_id, conflicts in conflicts_by_id.items():
+        for other in conflicts:
+            if other not in seen_ids:
+                errors.append(f"{pack_id}: conflict references unknown pack '{other}'")
+            elif pack_id not in conflicts_by_id.get(other, ()):
+                errors.append(
+                    f"{pack_id}: conflict with '{other}' must be declared on both packs"
+                )
 
     return errors
 
