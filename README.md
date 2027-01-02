@@ -5,7 +5,7 @@
 [**Previews**](https://raulcorreia7.github.io/bof3-previews/) ·
 [Downloads Hub](https://github.com/raulcorreia7/bof3-downloads)
 
-Optional `.pk4` packs for *Breath of Fire III* Enhanced: lighting rules, localization catalogs,
+Optional ZIP packs for *Breath of Fire III* Enhanced: lighting rules, localization catalogs,
 widescreen UI and HUD layouts, and an optional 60fps opening movie. This repository holds the
 catalog behind Enhanced's mod store. Classic does not load mod packs. Bring your own US PlayStation
 disc image (`SLUS-00422`) to play Enhanced; no retail disc tracks or executables are distributed
@@ -20,14 +20,14 @@ archive with its preview, discussion, reproduction steps, and contribution path.
 
 - **Option 1 (Easiest: In-game mod store):** Open **Gameplay → Mods → Browse** in Enhanced. It loads
   `catalog.toml` from this repository automatically for one-click install.
-- **Option 2 (One-folder manual install):** Download the `.pk4` files you want from the
+- **Option 2 (One-folder manual install):** Download the archives you want from the
   [latest release](https://github.com/raulcorreia7/bof3-mods/releases/latest), verify them against
   the release checksum file (`SHA256SUMS` through v0.3.0, `SHA256SUMS.txt` after that), and copy
   them into the `mods/` folder beside `bof3-enhanced`. Leave the archives packed; do not unzip them.
   Enable packs under **Gameplay → Mods**.
 
 To update or remove a pack, disable it in **Gameplay → Mods**, close Enhanced, replace or delete the
-`.pk4` file in `mods/`, then start Enhanced again.
+archive in `mods/`, then start Enhanced again.
 
 Enhanced releases already include the 13-language `languages/languages.pk4`, and the sources are in
 [bof3-modpacks](https://github.com/raulcorreia7/bof3-modpacks). The store also lists `languages.pk4`
@@ -45,12 +45,18 @@ The v0.4.0 language archive predates the
 [expanded interface catalogs](https://github.com/raulcorreia7/bof3-modpacks/pull/70). To preview the
 newer strings and fonts, build from
 [pack sources](https://github.com/raulcorreia7/bof3-modpacks/blob/main/docs/building.md) and attach
-the resulting `languages.pk4` in Studio. The release checksum applies only to the published archive.
-Compare the [font and UI captures](https://raulcorreia7.github.io/bof3-previews/?track=modern-font).
+the resulting language archive in Studio. The release checksum applies only to the published
+archive. Compare the
+[font and UI captures](https://raulcorreia7.github.io/bof3-previews/?track=modern-font).
 
 ## Official packs
 
-| Pack                 | Axis     | Description                                                          | Discuss                                                         |
+Use `.zip` for new packs. The current v0.4.0 downloads use the older `.pk4` extension for ZIP
+archives. Enhanced and Studio read both. Verify the original download before renaming it. For
+example, `brightmaps.pk4` can become `brightmaps.zip` without extracting or repacking it. Keep one
+copy of each pack installed.
+
+| v0.4.0 download      | Axis     | Description                                                          | Discuss                                                         |
 | -------------------- | -------- | -------------------------------------------------------------------- | --------------------------------------------------------------- |
 | `brightmaps.pk4`     | lighting | Spectral brightmap rules and lighting mappings (default enabled)     | [#18](https://github.com/raulcorreia7/bof3-mods/discussions/18) |
 | `languages.pk4`      | language | 13 menu language catalogs with regional font sheets                  | [#21](https://github.com/raulcorreia7/bof3-mods/discussions/21) |
