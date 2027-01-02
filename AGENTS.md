@@ -12,14 +12,16 @@
   alignment; `tests/test_doctor.py` covers validator behavior; `ruff.toml` configures Python lint
   and format rules; [SECURITY.md](SECURITY.md) covers vulnerability reporting).
 - `catalog.toml` declares `schema = 1` and `version = 1`. Each `[[packs]]` entry carries `name`,
-  `description`, SemVer `version`, `category`, `schema = 1`, `default_enabled`, `tags`, `conflicts`,
-  an HTTPS release `url` ending in `.zip` (or legacy `.pk4`), lowercase 64-hex `sha256`, and
-  positive `bytes`. New pack archives use `.zip`; existing `.pk4` downloads stay supported.
-- Active packs own one unique category and orthogonal axis, compose in any subset with zero
-  conflicts, and keep `conflicts = []` unless a symmetric conflict is required. Retired packs
-  (historical gameplay, atmosphere, theme, and haptic ids) are rejected by `tools/doctor.py`.
-  Optional 60fps opening movie entries use `opening_pack.py` from `bof3-modpacks` and
-  `category = "movie"` with `restart_required = true`.
+  `description`, SemVer `version`, `category`, `schema = 1`, `default_enabled`, `tags`, optional
+  `conflicts`, optional Factorio-style `dependencies` (`<id>`, `? <id>`, `(?) <id>`, `~ <id>`,
+  `! <id>`, with optional version constraint), optional `meta_pack = true`, and (unless it is a
+  virtual meta-pack with no artifact fields) an HTTPS release `url` ending in `.zip` (or legacy
+  `.pk4`), lowercase 64-hex `sha256`, and positive `bytes`. Shared categories are allowed so
+  composable mods and meta-packs can build on each other without rigid category walls.
+- Retired packs (historical gameplay, atmosphere, theme, and haptic ids) are rejected by
+  `tools/doctor.py`. `conflicts`, when set, must be symmetric. Optional 60fps opening movie entries
+  use `opening_pack.py` from `bof3-modpacks` and `category = "movie"` with
+  `restart_required = true`.
 
 ## Engineering and craft rules
 
