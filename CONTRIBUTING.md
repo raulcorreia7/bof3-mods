@@ -27,12 +27,18 @@ build tooling live in `bof3-modpacks`.
   [bof3-mods Discussions](https://github.com/raulcorreia7/bof3-mods/discussions); the
   [pack guide](https://github.com/raulcorreia7/bof3-modpacks/blob/main/docs/mods.md) lists each
   archive with its preview, discussion, reproduction steps, and contribution path.
+
+- Publish new archives as `.zip`. Keep historical `.pk4` links and checksums intact. Change the
+  active catalog URL only when the corresponding ZIP download is available and verified.
+
 - Pack changes start in [bof3-modpacks](https://github.com/raulcorreia7/bof3-modpacks); update
   `catalog.toml` and release assets together and keep filenames, SHA-256 digests, and byte counts
   aligned.
+
 - Pull requests include **Links** (pack discussion, preview URL, related public issues or PRs),
   **How to reproduce** (download, verify, install, and test steps), and **How to contribute**
   (files, checks, docs, and follow-up scope). The pull request template mirrors these sections.
+
 - Visual changes also need before/after previews in
   [bof3-previews](https://github.com/raulcorreia7/bof3-previews).
 
