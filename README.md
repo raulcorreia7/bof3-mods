@@ -18,15 +18,15 @@ archive with its preview, discussion, reproduction steps, and contribution path.
 
 ## 30-second quick install
 
-- **Option 1 (Easiest: In-game mod store):** Open **Gameplay → Mods → Browse** in Enhanced. It loads
+- **Option 1 (Easiest: In-game mod store):** Open **System → Mod Store** in Enhanced. It loads
   `catalog.toml` from this repository automatically for one-click install.
 - **Option 2 (One-folder manual install):** Download the archives you want from the
   [latest release](https://github.com/raulcorreia7/bof3-mods/releases/latest), verify them against
   the release checksum file (`SHA256SUMS` through v0.3.0, `SHA256SUMS.txt` after that), and copy
   them into the `mods/` folder beside `bof3-enhanced`. Leave the archives packed; do not unzip them.
-  Enable packs under **Gameplay → Mods**.
+  Enable packs under **System → Mods**.
 
-To update or remove a pack, disable it in **Gameplay → Mods**, close Enhanced, replace or delete the
+To update or remove a pack, disable it in **System → Mods**, close Enhanced, replace or delete the
 archive in `mods/`, then start Enhanced again.
 
 Enhanced releases already include the 13-language `languages/languages.pk4`, and the sources are in
@@ -71,7 +71,7 @@ theme packs remain supported locally in Enhanced.
 ## Optional 60fps opening movie pack
 
 The opening movie is never bundled in Enhanced desktop or Android releases or stored in Git. Install
-`opening-60fps.pk4` directly from **Gameplay → Mods → Browse** (or copy it from the
+`opening-60fps.pk4` directly from **System → Mod Store** (or copy it from the
 [latest release](https://github.com/raulcorreia7/bof3-mods/releases/latest) into `mods/`), select
 `auto` or `1080` under **Display → Opening Movie**, and restart Enhanced.
 

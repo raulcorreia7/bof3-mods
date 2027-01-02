@@ -7,11 +7,14 @@
   lives in [bof3-enhanced](https://github.com/raulcorreia7/bof3-enhanced).
 - Read [README.md](README.md) and [CONTRIBUTING.md](CONTRIBUTING.md) before changing a catalog
   entry, archive, or release note.
-- Entry points: `make doctor`, `make validate`, `make release-check`, and `make check`
-  (`tools/doctor.py` validates catalog integrity, archives, hashes, and changelog state).
-- `catalog.toml` declares `schema = 1` and `version = 1`. Each `[[packs]]` entry carries `version`,
-  `category`, `schema = 1`, `default_enabled`, `tags`, `conflicts`, an HTTPS release `url`,
-  lowercase 64-hex `sha256`, and `bytes`.
+- Entry points: `make doctor`, `make validate`, `make lint`, `make test`, `make release-check`, and
+  `make check` (`tools/doctor.py` validates catalog integrity, archives, hashes, and README
+  alignment; `tests/test_doctor.py` covers validator behavior; `ruff.toml` configures Python lint
+  and format rules; [SECURITY.md](SECURITY.md) covers vulnerability reporting).
+- `catalog.toml` declares `schema = 1` and `version = 1`. Each `[[packs]]` entry carries `name`,
+  `description`, SemVer `version`, `category`, `schema = 1`, `default_enabled`, `tags`, `conflicts`,
+  an HTTPS release `url` ending in `.zip` (or legacy `.pk4`), lowercase 64-hex `sha256`, and
+  positive `bytes`. New pack archives use `.zip`; existing `.pk4` downloads stay supported.
 - Active packs own one unique category and orthogonal axis, compose in any subset with zero
   conflicts, and keep `conflicts = []` unless a symmetric conflict is required. Retired packs
   (historical gameplay, atmosphere, theme, and haptic ids) are rejected by `tools/doctor.py`.
@@ -64,8 +67,9 @@
 - Work in a topic branch and worktree outside `/tmp`
   (`git worktree add ../bof3-mods-<topic> -b <topic>`), set `core.fsmonitor=false`, and never edit
   shared `main` or `enhanced` checkouts as a workspace.
-- Shift left with the narrowest local gates: run `make doctor`, `make validate`, and `make check`
-  before merge; keep CI and `CONTRIBUTING.md` aligned with these commands.
+- Shift left with the narrowest local gates: run `make doctor`, `make validate`, `make lint`,
+  `make test`, `make check`, `make format-check`, and `ripwire --quality-delta` before merge; keep
+  CI and `CONTRIBUTING.md` aligned with these commands.
 - Group related edits into one consolidated pull request. Use independent visual and adversarial QA.
 - Public privacy boundary: never commit or name game data, retail assets, local filesystem paths,
   home directories, retail disc paths, or private repositories and runner names.

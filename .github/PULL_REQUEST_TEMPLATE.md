@@ -22,7 +22,7 @@
 
 ## Visual proof
 
-<!-- Before/after screenshots, GIFs, short clips, or workbench links for visual or pack-preview changes. Write N/A otherwise. -->
+<!-- Before/after screenshots, lossless WebP stills, compact H.264/AAC MP4 clips, or workbench links in bof3-previews (no GIFs). Write N/A otherwise. -->
 
 ## Verification and numbers
 
@@ -30,7 +30,7 @@
 
 ## Checks
 
-- [ ] `make doctor` and `make validate` pass.
-- [ ] `make check` and `make release-check` pass.
+- [ ] `make doctor`, `make validate`, `make lint`, and `make test` pass.
+- [ ] `make check`, `make format-check`, and `make release-check` pass.
 - [ ] No private paths, game data, or video binaries are committed.
 - [ ] `CHANGELOG.md` and `README.md` are updated when catalog entries change.
