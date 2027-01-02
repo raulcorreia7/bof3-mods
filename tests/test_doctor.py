@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import importlib.util
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -17,6 +18,7 @@ def _load_doctor() -> ModuleType:
     if spec is None or spec.loader is None:
         raise RuntimeError(f"Could not load {path}")
     module = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = module
     spec.loader.exec_module(module)
     return module
 
@@ -24,7 +26,7 @@ def _load_doctor() -> ModuleType:
 DOCTOR = _load_doctor()
 
 
-def _pack_toml(pack_id: str = "sample", ext: str = ".zip", **fields: object) -> str:
+def _pack_toml(pack_id: str = "sample", ext: str | None = ".zip", **fields: object) -> str:
     values: dict[str, object] = {
         "name": "Sample Pack",
         "description": "Sample description.",
@@ -33,11 +35,11 @@ def _pack_toml(pack_id: str = "sample", ext: str = ".zip", **fields: object) -> 
         "schema": 1,
         "default_enabled": True,
         "tags": ["ui"],
-        "conflicts": [],
-        "url": f"{DOCTOR.RELEASE_PREFIX}v1.0.0/{pack_id}{ext}",
-        "sha256": "a" * 64,
-        "bytes": 128,
     }
+    if ext is not None:
+        values["url"] = f"{DOCTOR.RELEASE_PREFIX}v1.0.0/{pack_id}{ext}"
+        values["sha256"] = "a" * 64
+        values["bytes"] = 128
     values.update(fields)
     lines = ["[[packs]]", f'id = "{pack_id}"']
     for key, val in values.items():
@@ -74,14 +76,56 @@ class DoctorValidationTests(unittest.TestCase):
         errors = DOCTOR.validate_catalog(ROOT / "catalog.toml", ROOT / "README.md")
         self.assertEqual(errors, [])
 
-    def test_accepts_zip_and_legacy_pk4_artifacts(self) -> None:
+    def test_accepts_zip_legacy_pk4_and_shared_categories(self) -> None:
         body = (
             "schema = 1\nversion = 1\n\n"
             + _pack_toml("hud", ".zip", category="ui")
             + "\n"
-            + _pack_toml("lang", ".pk4", category="language")
+            + _pack_toml("hud-alt", ".pk4", category="ui")
         )
-        self.assertEqual(_validate(body, "`hud.zip` and `lang.pk4`\n"), [])
+        self.assertEqual(_validate(body, "`hud.zip` and `hud-alt.pk4`\n"), [])
+
+    def test_accepts_composable_dependencies_and_meta_packs(self) -> None:
+        body = (
+            "schema = 1\nversion = 1\n\n"
+            + _pack_toml("base-pack", ".zip", category="ui")
+            + "\n"
+            + _pack_toml(
+                "addon-pack",
+                ".zip",
+                category="ui",
+                dependencies=[
+                    "base-pack >= 1.0.0",
+                    "? optional-pack",
+                    "(?) extra-pack",
+                    "~ base-pack-alt",
+                    "! legacy-pack",
+                ],
+            )
+            + "\n"
+            + _pack_toml("base-pack-alt", ".pk4", category="ui")
+            + "\n"
+            + _pack_toml(
+                "starter-bundle",
+                None,
+                category="bundle",
+                meta_pack=True,
+                dependencies=["base-pack", "addon-pack", "? optional-pack"],
+            )
+            + "\n"
+            + _pack_toml(
+                "archived-bundle",
+                ".zip",
+                category="bundle",
+                meta_pack=True,
+                dependencies=["base-pack"],
+            )
+        )
+        readme = (
+            "`base-pack.zip` `addon-pack.zip` `base-pack-alt.pk4` "
+            "`starter-bundle` `archived-bundle.zip`\n"
+        )
+        self.assertEqual(_validate(body, readme), [])
 
     def test_rejects_bad_extensions_and_readme_mismatches(self) -> None:
         cases = [
@@ -104,12 +148,35 @@ class DoctorValidationTests(unittest.TestCase):
             ],
         )
         self._assert_error_substrings(
+            [_pack_toml("themes", category="ui", sha256="BAD", bytes=0)],
+            "`themes.zip`\n",
+            ["retired 'themes'", "sha256", "bytes"],
+        )
+
+    def test_rejects_invalid_dependencies_cycles_and_empty_meta_pack(self) -> None:
+        self._assert_error_substrings(
             [
-                _pack_toml("themes", category="ui", sha256="BAD", bytes=0),
-                _pack_toml("other", category="ui"),
+                _pack_toml(
+                    "alpha",
+                    category="a",
+                    conflicts=["beta"],
+                    dependencies=["alpha", "bad dep!", "missing-req", "beta", "? dup", "? dup"],
+                ),
+                _pack_toml("beta", category="b", conflicts=["alpha"], dependencies=["alpha"]),
+                _pack_toml("empty-meta", None, category="bundle", meta_pack=True, dependencies=[]),
+                _pack_toml("partial-meta", None, category="bundle", meta_pack=True, bytes=128),
             ],
-            "`themes.zip` `other.zip`\n",
-            ["retired 'themes'", "already owned", "sha256", "bytes"],
+            "`alpha.zip` `beta.zip` `empty-meta` `partial-meta`\n",
+            [
+                "cannot reference itself",
+                "invalid dependency spec",
+                "unknown pack 'missing-req'",
+                "contradicts conflicts list",
+                "duplicate dependency target 'dup'",
+                "dependency cycle detected",
+                "meta_pack must declare at least one",
+                "missing required key 'url'",
+            ],
         )
 
     def test_enforces_symmetric_conflicts(self) -> None:
