@@ -31,8 +31,22 @@ To update or remove a pack, disable it in **Gameplay → Mods**, close Enhanced,
 
 Enhanced releases already include the 13-language `languages/languages.pk4`, and the sources are in
 [bof3-modpacks](https://github.com/raulcorreia7/bof3-modpacks). The store also lists `languages.pk4`
-for manual installs and older builds. Pick your language under **Gameplay → Language**. New packs
-use the unified base version `1` (`schema = 1` or `schema_version = 1`).
+for manual installs and older builds. Pick your language under **System → Language & Packs →
+Language**. New packs use the unified base version `1` (`schema = 1` or `schema_version = 1`).
+
+## Modern HD and pack verification
+
+Choose the built-in Modern HD preset or Diorama scene preset in Enhanced. Brightmaps and Widescreen
+UI & HUD are enabled by default. Languages and the opening movie are optional. Use the
+[active catalog](https://github.com/raulcorreia7/bof3-mods/blob/main/catalog.toml) for the current
+selection. The catalog attached to v0.4.0 also lists retired packs.
+
+The v0.4.0 language archive predates the
+[expanded interface catalogs](https://github.com/raulcorreia7/bof3-modpacks/pull/70). To preview the
+newer strings and fonts, build from
+[pack sources](https://github.com/raulcorreia7/bof3-modpacks/blob/main/docs/building.md) and attach
+the resulting `languages.pk4` in Studio. The release checksum applies only to the published archive.
+Compare the [font and UI captures](https://raulcorreia7.github.io/bof3-previews/?track=modern-font).
 
 ## Official packs
 
